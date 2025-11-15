@@ -1,0 +1,1001 @@
+feedback_id,customer_id,feedback_text,source,rating,timestamp
+1,CUST7265,"terrible customer service, no response to my complaints!",email,3,2025-10-11 23:49:58.559330
+2,CUST9322,"terrible customer service, no response to my complaints!",social_media,3,2025-10-08 23:49:58.559506
+3,CUST6051,Fast delivery and good packaging!,chat,4,2025-10-09 23:49:58.559565
+4,CUST3558,Great product! I love using it every day.,chat,5,2025-10-20 23:49:58.559622
+5,CUST2528,"average service, could be better.",social_media,3,2025-10-27 23:49:58.559678
+6,CUST9792,Fast delivery and good packaging.,social_media,5,2025-10-02 23:49:58.559737
+7,CUST7235,"Neutral experience, no major issues.",chat,2,2025-10-15 23:49:58.559787
+8,CUST4152,"Average service, could be better.",social_media,4,2025-10-26 23:49:58.559838
+9,CUST7873,"Excellent customer service, very responsive and helpful.",chat,2,2025-10-18 23:49:58.559890
+10,CUST8629,"excellent customer service, very responsive and helpful.",chat,4,2025-10-07 23:49:58.559947
+11,CUST5887,"Average service, could be better.",email,5,2025-10-04 23:49:58.559997
+12,CUST9006,"Shipping was delayed by two weeks, unacceptable.",email,1,2025-10-21 23:49:58.560048
+13,CUST6618,"Not worth the money, very disappointed.",email,4,2025-10-13 23:49:58.560098
+14,CUST7184,"Not worth the money, very disappointed!",social_media,3,2025-10-02 23:49:58.560149
+15,CUST3454,"Terrible customer service, no response to my complaints.",email,4,2025-10-06 23:49:58.560198
+16,CUST6056,fast delivery and good packaging.,social_media,4,2025-10-27 23:49:58.560249
+17,CUST7910,fast delivery and good packaging!,social_media,3,2025-10-16 23:49:58.560298
+18,CUST8035,"Terrible customer service, no response to my complaints!",social_media,1,2025-10-17 23:49:58.560349
+19,CUST2757,"the quality exceeded my expectations, will buy again.",social_media,1,2025-10-25 23:49:58.560401
+20,CUST7668,"Terrible customer service, no response to my complaints.",social_media,5,2025-10-23 23:49:58.560450
+21,CUST3693,"the product is okay, nothing special!",social_media,4,2025-10-02 23:49:58.560500
+22,CUST6592,"Average service, could be better.",chat,3,2025-10-23 23:49:58.560549
+23,CUST6864,"Neutral experience, no major issues.",email,1,2025-10-27 23:49:58.560598
+24,CUST1663,"Terrible customer service, no response to my complaints.",chat,3,2025-10-15 23:49:58.560647
+25,CUST7585,"The product is okay, nothing special.",chat,1,2025-10-10 23:49:58.560699
+26,CUST1698,"Average service, could be better!",chat,2,2025-10-13 23:49:58.560750
+27,CUST8392,"Excellent customer service, very responsive and helpful.",chat,4,2025-10-29 23:49:58.560801
+28,CUST6535,"The quality exceeded my expectations, will buy again.",chat,2,2025-10-07 23:49:58.560852
+29,CUST5389,Amazing features and user-friendly interface.,social_media,3,2025-10-06 23:49:58.560917
+30,CUST5282,fast delivery and good packaging!,chat,3,2025-10-24 23:49:58.560975
+31,CUST2986,"Received the order on time, product as expected.",social_media,4,2025-10-11 23:49:58.561025
+32,CUST7694,Amazing features and user-friendly interface!,social_media,4,2025-10-12 23:49:58.561074
+33,CUST6534,"Not worth the money, very disappointed.",email,3,2025-10-20 23:49:58.561124
+34,CUST3049,"the quality exceeded my expectations, will buy again.",social_media,4,2025-10-29 23:49:58.561174
+35,CUST8400,"Neutral experience, no major issues!",email,5,2025-10-27 23:49:58.561227
+36,CUST2648,"the quality exceeded my expectations, will buy again!",social_media,4,2025-10-22 23:49:58.561277
+37,CUST6592,Amazing features and user-friendly interface.,chat,4,2025-10-27 23:49:58.561327
+38,CUST3869,"shipping was delayed by two weeks, unacceptable.",email,2,2025-10-27 23:49:58.561378
+39,CUST5911,"Received the order on time, product as expected!",email,4,2025-10-10 23:49:58.561448
+40,CUST5555,"not worth the money, very disappointed.",social_media,3,2025-10-03 23:49:58.561504
+41,CUST1225,"the quality exceeded my expectations, will buy again.",chat,5,2025-10-09 23:49:58.561560
+42,CUST8996,"neutral experience, no major issues.",email,4,2025-10-14 23:49:58.561610
+43,CUST3205,"the quality exceeded my expectations, will buy again.",social_media,1,2025-10-01 23:49:58.561659
+44,CUST4420,"neutral experience, no major issues!",email,3,2025-10-13 23:49:58.561708
+45,CUST1980,"Neutral experience, no major issues!",email,3,2025-10-07 23:49:58.561767
+46,CUST1569,great product! i love using it every day.,social_media,2,2025-10-27 23:49:58.561817
+47,CUST4009,"not worth the money, very disappointed.",chat,2,2025-10-03 23:49:58.561866
+48,CUST8343,product doesn't match the description at all!,chat,2,2025-10-23 23:49:58.561916
+49,CUST9716,"received the order on time, product as expected!",chat,2,2025-10-02 23:49:58.561974
+50,CUST7655,Product doesn't match the description at all.,social_media,1,2025-10-16 23:49:58.562023
+51,CUST1853,"Neutral experience, no major issues.",social_media,4,2025-10-11 23:49:58.562073
+52,CUST5777,"shipping was delayed by two weeks, unacceptable!",chat,5,2025-10-24 23:49:58.562124
+53,CUST4124,standard quality product for the price.,chat,3,2025-10-02 23:49:58.562174
+54,CUST5142,"Average service, could be better!",email,4,2025-10-27 23:49:58.562224
+55,CUST5752,"Terrible customer service, no response to my complaints.",email,2,2025-10-06 23:49:58.562273
+56,CUST9308,Standard quality product for the price!,social_media,4,2025-10-07 23:49:58.562324
+57,CUST1512,Standard quality product for the price.,email,4,2025-10-15 23:49:58.562379
+58,CUST4343,"Excellent customer service, very responsive and helpful.",chat,1,2025-10-01 23:49:58.562429
+59,CUST4147,"Terrible customer service, no response to my complaints.",social_media,5,2025-10-04 23:49:58.562479
+60,CUST3141,"The quality exceeded my expectations, will buy again.",email,1,2025-10-16 23:49:58.562528
+61,CUST7484,"neutral experience, no major issues.",email,4,2025-10-23 23:49:58.562577
+62,CUST3849,amazing features and user-friendly interface.,email,5,2025-10-10 23:49:58.562627
+63,CUST5611,standard quality product for the price!,chat,2,2025-10-14 23:49:58.562677
+64,CUST1851,"not worth the money, very disappointed.",social_media,2,2025-10-06 23:49:58.562726
+65,CUST3738,"Average service, could be better.",chat,3,2025-10-19 23:49:58.562775
+66,CUST8723,fast delivery and good packaging!,social_media,1,2025-10-01 23:49:58.562825
+67,CUST9967,"received the order on time, product as expected.",social_media,2,2025-10-01 23:49:58.562874
+68,CUST4974,Product doesn't match the description at all.,chat,2,2025-10-26 23:49:58.562934
+69,CUST8587,product doesn't match the description at all.,email,2,2025-10-05 23:49:58.562988
+70,CUST3967,Fast delivery and good packaging.,email,1,2025-10-27 23:49:58.563037
+71,CUST7806,great product! i love using it every day.,social_media,4,2025-10-25 23:49:58.563087
+72,CUST6917,"Average service, could be better!",email,5,2025-10-13 23:49:58.563137
+73,CUST1698,Great product! I love using it every day!,chat,4,2025-10-11 23:49:58.563185
+74,CUST1717,Great product! I love using it every day!,email,1,2025-10-10 23:49:58.563234
+75,CUST6588,"the quality exceeded my expectations, will buy again.",chat,5,2025-10-26 23:49:58.563283
+76,CUST6305,fast delivery and good packaging.,social_media,1,2025-10-23 23:49:58.563332
+77,CUST5330,"neutral experience, no major issues.",social_media,2,2025-10-19 23:49:58.563386
+78,CUST8056,"excellent customer service, very responsive and helpful.",social_media,4,2025-10-01 23:49:58.563439
+79,CUST7938,"Poor quality product, stopped working after a week.",social_media,5,2025-10-04 23:49:58.563492
+80,CUST2365,"excellent customer service, very responsive and helpful.",email,5,2025-10-10 23:49:58.563542
+81,CUST8419,Great product! I love using it every day.,social_media,1,2025-10-11 23:49:58.563591
+82,CUST5268,"Received the order on time, product as expected.",chat,3,2025-10-17 23:49:58.563640
+83,CUST4072,"excellent customer service, very responsive and helpful!",chat,2,2025-10-27 23:49:58.563690
+84,CUST1823,"Received the order on time, product as expected.",chat,1,2025-10-29 23:49:58.563738
+85,CUST2852,"poor quality product, stopped working after a week.",email,2,2025-10-15 23:49:58.563787
+86,CUST7190,Fast delivery and good packaging!,chat,5,2025-10-21 23:49:58.563837
+87,CUST3703,great product! i love using it every day.,chat,1,2025-10-07 23:49:58.563887
+88,CUST9549,"Shipping was delayed by two weeks, unacceptable!",social_media,4,2025-10-18 23:49:58.563941
+89,CUST3745,"Not worth the money, very disappointed.",email,2,2025-10-02 23:49:58.563990
+90,CUST8102,"Excellent customer service, very responsive and helpful.",email,1,2025-10-13 23:49:58.564040
+91,CUST1924,"shipping was delayed by two weeks, unacceptable!",email,5,2025-10-17 23:49:58.564089
+92,CUST5804,"Neutral experience, no major issues!",social_media,5,2025-10-15 23:49:58.564138
+93,CUST6124,"shipping was delayed by two weeks, unacceptable!",chat,2,2025-10-07 23:49:58.564188
+94,CUST8449,"not worth the money, very disappointed.",email,1,2025-10-05 23:49:58.564239
+95,CUST8266,"Poor quality product, stopped working after a week.",social_media,3,2025-10-29 23:49:58.564287
+96,CUST6989,fast delivery and good packaging!,social_media,4,2025-10-27 23:49:58.564337
+97,CUST5178,fast delivery and good packaging!,social_media,5,2025-10-13 23:49:58.564389
+98,CUST1716,fast delivery and good packaging.,chat,1,2025-10-26 23:49:58.564439
+99,CUST8239,"Neutral experience, no major issues!",email,1,2025-10-23 23:49:58.564488
+100,CUST5363,product doesn't match the description at all.,chat,2,2025-10-29 23:49:58.564537
+101,CUST4374,"Poor quality product, stopped working after a week.",email,3,2025-10-07 23:49:58.564587
+102,CUST7881,standard quality product for the price.,email,5,2025-10-24 23:49:58.564636
+103,CUST2331,"Excellent customer service, very responsive and helpful.",chat,2,2025-10-05 23:49:58.564685
+104,CUST3180,"poor quality product, stopped working after a week.",email,4,2025-10-01 23:49:58.564734
+105,CUST5164,Amazing features and user-friendly interface.,chat,1,2025-10-28 23:49:58.564783
+106,CUST2906,"poor quality product, stopped working after a week.",email,2,2025-10-15 23:49:58.564833
+107,CUST9472,"shipping was delayed by two weeks, unacceptable.",social_media,3,2025-10-27 23:49:58.564882
+108,CUST8570,"the quality exceeded my expectations, will buy again!",social_media,5,2025-10-09 23:49:58.564947
+109,CUST7981,Fast delivery and good packaging.,chat,4,2025-10-29 23:49:58.564999
+110,CUST8240,Fast delivery and good packaging.,email,4,2025-10-04 23:49:58.565050
+111,CUST3878,"shipping was delayed by two weeks, unacceptable.",social_media,1,2025-10-14 23:49:58.565099
+112,CUST2276,"Received the order on time, product as expected!",email,2,2025-10-10 23:49:58.565149
+113,CUST1364,standard quality product for the price!,social_media,2,2025-10-04 23:49:58.565199
+114,CUST3797,"neutral experience, no major issues!",social_media,3,2025-10-19 23:49:58.565249
+115,CUST4086,standard quality product for the price.,email,2,2025-10-05 23:49:58.565299
+116,CUST7229,"Terrible customer service, no response to my complaints.",email,4,2025-10-04 23:49:58.565348
+117,CUST8561,"Neutral experience, no major issues.",email,1,2025-10-27 23:49:58.565398
+118,CUST8943,"shipping was delayed by two weeks, unacceptable.",email,2,2025-10-22 23:49:58.565448
+119,CUST6401,Great product! I love using it every day.,social_media,2,2025-10-28 23:49:58.565497
+120,CUST2460,"the product is okay, nothing special.",social_media,5,2025-10-08 23:49:58.565548
+121,CUST4735,Fast delivery and good packaging!,chat,4,2025-10-07 23:49:58.565599
+122,CUST6342,"Shipping was delayed by two weeks, unacceptable.",social_media,3,2025-10-24 23:49:58.565651
+123,CUST3551,"excellent customer service, very responsive and helpful.",social_media,4,2025-10-24 23:49:58.565701
+124,CUST7316,"the quality exceeded my expectations, will buy again!",chat,1,2025-10-18 23:49:58.565751
+125,CUST1224,Fast delivery and good packaging.,chat,2,2025-10-10 23:49:58.565803
+126,CUST2828,Great product! I love using it every day.,social_media,1,2025-10-19 23:49:58.565852
+127,CUST1009,Standard quality product for the price.,email,3,2025-10-25 23:49:58.565904
+128,CUST2619,"terrible customer service, no response to my complaints.",chat,4,2025-10-29 23:49:58.565953
+129,CUST4490,standard quality product for the price!,email,1,2025-10-13 23:49:58.566002
+130,CUST9567,Fast delivery and good packaging!,chat,4,2025-10-19 23:49:58.566054
+131,CUST4391,"shipping was delayed by two weeks, unacceptable.",chat,4,2025-10-08 23:49:58.566103
+132,CUST7941,"Average service, could be better!",email,3,2025-10-27 23:49:58.566153
+133,CUST5227,fast delivery and good packaging.,email,5,2025-10-05 23:49:58.566202
+134,CUST7943,"Received the order on time, product as expected.",chat,1,2025-10-11 23:49:58.566251
+135,CUST3712,"received the order on time, product as expected!",chat,1,2025-10-13 23:49:58.566300
+136,CUST5018,great product! i love using it every day.,social_media,2,2025-10-23 23:49:58.566349
+137,CUST6567,"The quality exceeded my expectations, will buy again.",chat,3,2025-10-10 23:49:58.566400
+138,CUST1922,standard quality product for the price.,social_media,5,2025-10-26 23:49:58.566452
+139,CUST1950,"Received the order on time, product as expected.",chat,1,2025-10-29 23:49:58.566503
+140,CUST7028,"neutral experience, no major issues!",chat,2,2025-10-15 23:49:58.566553
+141,CUST3371,amazing features and user-friendly interface.,email,4,2025-10-18 23:49:58.566602
+142,CUST1793,"received the order on time, product as expected.",chat,3,2025-10-19 23:49:58.566651
+143,CUST7166,"the product is okay, nothing special.",email,4,2025-10-15 23:49:58.566700
+144,CUST1984,product doesn't match the description at all.,chat,3,2025-10-29 23:49:58.566749
+145,CUST4876,standard quality product for the price.,social_media,4,2025-10-22 23:49:58.566798
+146,CUST6109,standard quality product for the price.,chat,1,2025-10-11 23:49:58.566847
+147,CUST6732,"Received the order on time, product as expected!",chat,1,2025-10-09 23:49:58.566900
+148,CUST2854,product doesn't match the description at all.,chat,4,2025-10-08 23:49:58.566958
+149,CUST9393,"terrible customer service, no response to my complaints.",social_media,5,2025-10-10 23:49:58.567007
+150,CUST1536,"Shipping was delayed by two weeks, unacceptable.",email,2,2025-10-04 23:49:58.567057
+151,CUST7490,"The product is okay, nothing special.",chat,2,2025-10-13 23:49:58.567106
+152,CUST2990,"The product is okay, nothing special!",social_media,4,2025-10-10 23:49:58.567159
+153,CUST5757,"poor quality product, stopped working after a week.",email,1,2025-10-04 23:49:58.567209
+154,CUST4432,"average service, could be better.",chat,5,2025-10-13 23:49:58.567258
+155,CUST5422,Amazing features and user-friendly interface.,chat,4,2025-10-29 23:49:58.567307
+156,CUST3079,"received the order on time, product as expected.",chat,3,2025-10-01 23:49:58.567358
+157,CUST3065,great product! i love using it every day.,email,5,2025-10-29 23:49:58.567407
+158,CUST6797,"Neutral experience, no major issues.",social_media,2,2025-10-11 23:49:58.567456
+159,CUST5873,standard quality product for the price.,email,5,2025-10-20 23:49:58.567505
+160,CUST8643,"The quality exceeded my expectations, will buy again.",chat,2,2025-10-12 23:49:58.567553
+161,CUST9519,"Terrible customer service, no response to my complaints.",email,1,2025-10-08 23:49:58.567602
+162,CUST4054,"shipping was delayed by two weeks, unacceptable.",social_media,5,2025-10-22 23:49:58.567651
+163,CUST7612,"excellent customer service, very responsive and helpful!",social_media,3,2025-10-16 23:49:58.567703
+164,CUST3198,Standard quality product for the price.,social_media,2,2025-10-09 23:49:58.567753
+165,CUST9705,"The quality exceeded my expectations, will buy again.",email,3,2025-10-29 23:49:58.567804
+166,CUST5566,standard quality product for the price.,email,4,2025-10-07 23:49:58.567857
+167,CUST8083,"average service, could be better.",email,5,2025-10-27 23:49:58.567910
+168,CUST3679,amazing features and user-friendly interface.,chat,4,2025-10-03 23:49:58.567959
+169,CUST3599,"neutral experience, no major issues.",social_media,1,2025-10-28 23:49:58.568007
+170,CUST3051,"received the order on time, product as expected.",email,1,2025-10-04 23:49:58.568056
+171,CUST7981,product doesn't match the description at all.,email,5,2025-10-12 23:49:58.568108
+172,CUST6796,Fast delivery and good packaging.,chat,4,2025-10-05 23:49:58.568159
+173,CUST3074,"Poor quality product, stopped working after a week.",chat,4,2025-10-05 23:49:58.568208
+174,CUST7136,standard quality product for the price.,chat,3,2025-10-09 23:49:58.568259
+175,CUST3681,"Terrible customer service, no response to my complaints!",chat,5,2025-10-16 23:49:58.568309
+176,CUST6490,"Excellent customer service, very responsive and helpful.",chat,3,2025-10-04 23:49:58.568360
+177,CUST9378,"Received the order on time, product as expected.",email,3,2025-10-23 23:49:58.568409
+178,CUST7212,"not worth the money, very disappointed.",social_media,2,2025-10-06 23:49:58.568458
+179,CUST8101,Great product! I love using it every day.,chat,4,2025-10-03 23:49:58.568506
+180,CUST3120,"Received the order on time, product as expected.",social_media,2,2025-10-21 23:49:58.568554
+181,CUST7185,"not worth the money, very disappointed.",email,1,2025-10-05 23:49:58.568603
+182,CUST4549,"Terrible customer service, no response to my complaints.",social_media,3,2025-10-24 23:49:58.568652
+183,CUST4004,"excellent customer service, very responsive and helpful.",social_media,5,2025-10-13 23:49:58.568701
+184,CUST9407,product doesn't match the description at all.,email,1,2025-10-11 23:49:58.568754
+185,CUST8119,"not worth the money, very disappointed!",social_media,5,2025-10-24 23:49:58.568803
+186,CUST4993,"Not worth the money, very disappointed.",email,2,2025-10-21 23:49:58.568856
+187,CUST6913,"received the order on time, product as expected.",chat,2,2025-10-09 23:49:58.568905
+188,CUST9007,"Poor quality product, stopped working after a week!",chat,5,2025-10-12 23:49:58.568964
+189,CUST4042,"the product is okay, nothing special.",social_media,5,2025-10-12 23:49:58.569015
+190,CUST3667,"The product is okay, nothing special.",chat,1,2025-10-02 23:49:58.569064
+191,CUST5278,"Received the order on time, product as expected.",chat,3,2025-10-07 23:49:58.569114
+192,CUST8564,"average service, could be better.",social_media,1,2025-10-12 23:49:58.569162
+193,CUST9930,Great product! I love using it every day!,email,2,2025-10-20 23:49:58.569212
+194,CUST4810,"excellent customer service, very responsive and helpful!",chat,3,2025-10-03 23:49:58.569262
+195,CUST9436,"Terrible customer service, no response to my complaints.",chat,4,2025-10-18 23:49:58.569311
+196,CUST4430,"Shipping was delayed by two weeks, unacceptable!",social_media,1,2025-10-10 23:49:58.569366
+197,CUST3033,Fast delivery and good packaging.,email,1,2025-10-26 23:49:58.569415
+198,CUST9173,"Excellent customer service, very responsive and helpful.",chat,5,2025-10-15 23:49:58.569464
+199,CUST2828,"Shipping was delayed by two weeks, unacceptable.",social_media,1,2025-10-01 23:49:58.569513
+200,CUST9202,fast delivery and good packaging.,social_media,4,2025-10-17 23:49:58.569561
+201,CUST6429,"Excellent customer service, very responsive and helpful.",email,4,2025-10-09 23:49:58.569614
+202,CUST1936,"The quality exceeded my expectations, will buy again.",email,2,2025-10-13 23:49:58.569665
+203,CUST3736,product doesn't match the description at all.,social_media,5,2025-10-21 23:49:58.569714
+204,CUST8312,"The quality exceeded my expectations, will buy again.",chat,1,2025-10-06 23:49:58.569763
+205,CUST5675,"the quality exceeded my expectations, will buy again.",social_media,5,2025-10-16 23:49:58.569816
+206,CUST2218,Fast delivery and good packaging!,chat,3,2025-10-05 23:49:58.569866
+207,CUST1954,"excellent customer service, very responsive and helpful.",chat,1,2025-10-28 23:49:58.569916
+208,CUST9228,"Not worth the money, very disappointed!",social_media,3,2025-10-02 23:49:58.569965
+209,CUST1317,"Received the order on time, product as expected!",email,5,2025-10-01 23:49:58.570014
+210,CUST4930,"the quality exceeded my expectations, will buy again.",chat,3,2025-10-17 23:49:58.570064
+211,CUST2704,"Received the order on time, product as expected!",email,3,2025-10-17 23:49:58.570114
+212,CUST4738,"The product is okay, nothing special!",email,1,2025-10-24 23:49:58.570163
+213,CUST6150,"average service, could be better!",social_media,5,2025-10-07 23:49:58.570212
+214,CUST3403,product doesn't match the description at all.,chat,3,2025-10-28 23:49:58.570262
+215,CUST2136,"Neutral experience, no major issues.",email,5,2025-10-21 23:49:58.570314
+216,CUST2007,great product! i love using it every day.,social_media,2,2025-10-24 23:49:58.570366
+217,CUST2435,"the quality exceeded my expectations, will buy again.",chat,2,2025-10-02 23:49:58.570415
+218,CUST2887,standard quality product for the price.,chat,5,2025-10-26 23:49:58.570465
+219,CUST3752,"excellent customer service, very responsive and helpful!",social_media,1,2025-10-08 23:49:58.570514
+220,CUST9476,product doesn't match the description at all!,social_media,2,2025-10-18 23:49:58.570564
+221,CUST9220,Amazing features and user-friendly interface.,social_media,3,2025-10-19 23:49:58.570612
+222,CUST4356,Great product! I love using it every day.,chat,3,2025-10-26 23:49:58.570661
+223,CUST3844,great product! i love using it every day!,social_media,5,2025-10-01 23:49:58.570710
+224,CUST3896,"The product is okay, nothing special.",chat,4,2025-10-18 23:49:58.570760
+225,CUST5179,"not worth the money, very disappointed!",email,5,2025-10-24 23:49:58.570818
+226,CUST1933,"The quality exceeded my expectations, will buy again!",email,5,2025-10-15 23:49:58.570868
+227,CUST6390,"excellent customer service, very responsive and helpful.",email,3,2025-10-18 23:49:58.570925
+228,CUST9782,"the product is okay, nothing special!",chat,1,2025-10-03 23:49:58.570977
+229,CUST7059,"neutral experience, no major issues.",chat,4,2025-10-09 23:49:58.571026
+230,CUST2875,"Not worth the money, very disappointed.",chat,3,2025-10-26 23:49:58.571076
+231,CUST7644,"shipping was delayed by two weeks, unacceptable.",chat,1,2025-10-09 23:49:58.571125
+232,CUST2389,"Excellent customer service, very responsive and helpful.",social_media,5,2025-10-15 23:49:58.571174
+233,CUST5197,standard quality product for the price.,chat,3,2025-10-21 23:49:58.571224
+234,CUST4117,"Not worth the money, very disappointed.",social_media,3,2025-10-15 23:49:58.571276
+235,CUST7047,"poor quality product, stopped working after a week!",chat,4,2025-10-12 23:49:58.571327
+236,CUST2949,"average service, could be better.",email,2,2025-10-29 23:49:58.571410
+237,CUST4041,"Received the order on time, product as expected!",chat,2,2025-10-20 23:49:58.571464
+238,CUST3056,"terrible customer service, no response to my complaints.",email,3,2025-10-24 23:49:58.571514
+239,CUST4389,"shipping was delayed by two weeks, unacceptable!",social_media,1,2025-10-10 23:49:58.571563
+240,CUST1207,"neutral experience, no major issues.",social_media,3,2025-10-26 23:49:58.571612
+241,CUST8867,"Poor quality product, stopped working after a week.",chat,2,2025-10-20 23:49:58.571661
+242,CUST2560,"Neutral experience, no major issues.",social_media,2,2025-10-17 23:49:58.571710
+243,CUST2927,"The quality exceeded my expectations, will buy again!",chat,3,2025-10-01 23:49:58.571759
+244,CUST1661,"Terrible customer service, no response to my complaints.",email,3,2025-10-25 23:49:58.571814
+245,CUST7236,"Not worth the money, very disappointed.",email,3,2025-10-08 23:49:58.571863
+246,CUST1158,Standard quality product for the price!,social_media,1,2025-10-04 23:49:58.571913
+247,CUST1955,"received the order on time, product as expected!",email,4,2025-10-06 23:49:58.571965
+248,CUST6631,"Excellent customer service, very responsive and helpful.",email,3,2025-10-26 23:49:58.572015
+249,CUST2394,"excellent customer service, very responsive and helpful!",social_media,2,2025-10-04 23:49:58.572065
+250,CUST3958,"Poor quality product, stopped working after a week.",email,4,2025-10-29 23:49:58.572114
+251,CUST1525,"The quality exceeded my expectations, will buy again!",chat,4,2025-10-16 23:49:58.572163
+252,CUST3365,"Excellent customer service, very responsive and helpful!",social_media,5,2025-10-08 23:49:58.572213
+253,CUST4216,"Average service, could be better.",email,1,2025-10-03 23:49:58.572262
+254,CUST6543,"shipping was delayed by two weeks, unacceptable.",email,4,2025-10-18 23:49:58.572315
+255,CUST6724,"Not worth the money, very disappointed!",email,3,2025-10-20 23:49:58.572368
+256,CUST8115,"Average service, could be better.",chat,1,2025-10-29 23:49:58.572417
+257,CUST3734,"shipping was delayed by two weeks, unacceptable.",chat,4,2025-10-25 23:49:58.572466
+258,CUST3203,"average service, could be better!",email,1,2025-10-15 23:49:58.572515
+259,CUST1968,Standard quality product for the price.,chat,4,2025-10-25 23:49:58.572564
+260,CUST6178,Amazing features and user-friendly interface.,chat,5,2025-10-25 23:49:58.572613
+261,CUST3740,Great product! I love using it every day.,email,3,2025-10-12 23:49:58.572661
+262,CUST6342,"Not worth the money, very disappointed.",social_media,3,2025-10-06 23:49:58.572710
+263,CUST7294,standard quality product for the price.,social_media,2,2025-10-17 23:49:58.572759
+264,CUST9320,Amazing features and user-friendly interface!,chat,2,2025-10-07 23:49:58.572812
+265,CUST6238,"Not worth the money, very disappointed!",email,5,2025-10-04 23:49:58.572866
+266,CUST1302,"the product is okay, nothing special.",chat,2,2025-10-22 23:49:58.572923
+267,CUST4124,great product! i love using it every day.,social_media,1,2025-10-14 23:49:58.572975
+268,CUST1703,Fast delivery and good packaging.,email,2,2025-10-24 23:49:58.573024
+269,CUST4828,standard quality product for the price.,email,1,2025-10-17 23:49:58.573073
+270,CUST2667,Standard quality product for the price!,email,3,2025-10-24 23:49:58.573126
+271,CUST2388,"the quality exceeded my expectations, will buy again!",chat,2,2025-10-19 23:49:58.573176
+272,CUST5806,great product! i love using it every day.,chat,1,2025-10-15 23:49:58.573226
+273,CUST9927,fast delivery and good packaging.,social_media,4,2025-10-13 23:49:58.573276
+274,CUST8117,"The quality exceeded my expectations, will buy again.",chat,2,2025-10-20 23:49:58.573325
+275,CUST3863,"excellent customer service, very responsive and helpful.",chat,1,2025-10-28 23:49:58.573378
+276,CUST5399,"Poor quality product, stopped working after a week.",email,5,2025-10-25 23:49:58.573427
+277,CUST7570,standard quality product for the price!,social_media,3,2025-10-17 23:49:58.573477
+278,CUST6243,fast delivery and good packaging.,social_media,3,2025-10-15 23:49:58.573526
+279,CUST5882,"shipping was delayed by two weeks, unacceptable.",social_media,3,2025-10-28 23:49:58.573579
+280,CUST4610,"Neutral experience, no major issues.",email,4,2025-10-01 23:49:58.573628
+281,CUST7787,standard quality product for the price.,social_media,2,2025-10-04 23:49:58.573677
+282,CUST8052,"shipping was delayed by two weeks, unacceptable.",chat,3,2025-10-23 23:49:58.573726
+283,CUST6203,standard quality product for the price.,email,2,2025-10-26 23:49:58.573778
+284,CUST7284,"poor quality product, stopped working after a week.",social_media,1,2025-10-07 23:49:58.573828
+285,CUST5616,"Poor quality product, stopped working after a week!",chat,5,2025-10-15 23:49:58.573880
+286,CUST5815,product doesn't match the description at all!,chat,1,2025-10-13 23:49:58.573931
+287,CUST4683,product doesn't match the description at all.,social_media,5,2025-10-02 23:49:58.573980
+288,CUST4040,"terrible customer service, no response to my complaints.",chat,1,2025-10-07 23:49:58.574029
+289,CUST1630,"excellent customer service, very responsive and helpful!",email,1,2025-10-09 23:49:58.574079
+290,CUST8327,great product! i love using it every day.,chat,5,2025-10-19 23:49:58.574128
+291,CUST1769,Product doesn't match the description at all.,email,5,2025-10-27 23:49:58.574177
+292,CUST7602,"Terrible customer service, no response to my complaints.",email,2,2025-10-23 23:49:58.574227
+293,CUST7764,"Not worth the money, very disappointed.",chat,3,2025-10-16 23:49:58.574276
+294,CUST6472,Amazing features and user-friendly interface.,email,1,2025-10-03 23:49:58.574325
+295,CUST6051,"poor quality product, stopped working after a week.",email,4,2025-10-25 23:49:58.574376
+296,CUST9258,"average service, could be better.",social_media,5,2025-10-08 23:49:58.574425
+297,CUST6291,"average service, could be better.",email,2,2025-10-28 23:49:58.574474
+298,CUST1661,"Poor quality product, stopped working after a week!",email,3,2025-10-18 23:49:58.574526
+299,CUST1207,product doesn't match the description at all.,email,5,2025-10-20 23:49:58.574577
+300,CUST4719,"Neutral experience, no major issues!",chat,1,2025-10-10 23:49:58.574630
+301,CUST7099,"the quality exceeded my expectations, will buy again.",chat,5,2025-10-22 23:49:58.574681
+302,CUST7549,"Not worth the money, very disappointed.",email,1,2025-10-12 23:49:58.574730
+303,CUST3785,"not worth the money, very disappointed.",social_media,1,2025-10-01 23:49:58.574782
+304,CUST3817,"Neutral experience, no major issues.",email,2,2025-10-03 23:49:58.574832
+305,CUST8574,"Shipping was delayed by two weeks, unacceptable.",email,1,2025-10-04 23:49:58.574881
+306,CUST6435,amazing features and user-friendly interface!,chat,3,2025-10-25 23:49:58.574938
+307,CUST9785,Amazing features and user-friendly interface!,chat,4,2025-10-17 23:49:58.574989
+308,CUST8693,"the quality exceeded my expectations, will buy again!",chat,2,2025-10-21 23:49:58.575039
+309,CUST8373,standard quality product for the price.,email,3,2025-10-10 23:49:58.575088
+310,CUST5259,"Excellent customer service, very responsive and helpful.",chat,1,2025-10-16 23:49:58.575141
+311,CUST8045,great product! i love using it every day.,chat,5,2025-10-05 23:49:58.575194
+312,CUST1536,"Received the order on time, product as expected.",email,2,2025-10-15 23:49:58.575244
+313,CUST9734,Amazing features and user-friendly interface!,email,4,2025-10-16 23:49:58.575293
+314,CUST2884,amazing features and user-friendly interface.,chat,5,2025-10-19 23:49:58.575342
+315,CUST7488,"Neutral experience, no major issues.",chat,4,2025-10-28 23:49:58.575398
+316,CUST9648,"neutral experience, no major issues.",social_media,2,2025-10-07 23:49:58.575447
+317,CUST7406,"the quality exceeded my expectations, will buy again.",email,3,2025-10-14 23:49:58.575496
+318,CUST2382,"Average service, could be better.",email,4,2025-10-02 23:49:58.575546
+319,CUST8857,amazing features and user-friendly interface.,email,4,2025-10-25 23:49:58.575595
+320,CUST2549,amazing features and user-friendly interface.,social_media,5,2025-10-23 23:49:58.575644
+321,CUST8898,Fast delivery and good packaging.,email,5,2025-10-09 23:49:58.575692
+322,CUST6542,"Poor quality product, stopped working after a week!",chat,5,2025-10-25 23:49:58.575745
+323,CUST3385,great product! i love using it every day!,email,5,2025-10-25 23:49:58.575795
+324,CUST7036,"received the order on time, product as expected.",email,3,2025-10-10 23:49:58.575849
+325,CUST5719,"terrible customer service, no response to my complaints.",email,2,2025-10-02 23:49:58.575900
+326,CUST7164,"excellent customer service, very responsive and helpful.",social_media,1,2025-10-20 23:49:58.575953
+327,CUST9616,"received the order on time, product as expected.",email,1,2025-10-29 23:49:58.576002
+328,CUST9123,"Excellent customer service, very responsive and helpful!",email,1,2025-10-22 23:49:58.576051
+329,CUST8088,Fast delivery and good packaging.,social_media,2,2025-10-15 23:49:58.576100
+330,CUST7230,great product! i love using it every day.,social_media,5,2025-10-25 23:49:58.576149
+331,CUST9599,"not worth the money, very disappointed!",email,1,2025-10-27 23:49:58.576199
+332,CUST1365,"Not worth the money, very disappointed.",email,5,2025-10-26 23:49:58.576248
+333,CUST9964,"The product is okay, nothing special.",social_media,3,2025-10-08 23:49:58.576300
+334,CUST9551,"not worth the money, very disappointed!",chat,4,2025-10-05 23:49:58.576350
+335,CUST7979,"Shipping was delayed by two weeks, unacceptable.",chat,2,2025-10-16 23:49:58.576444
+336,CUST9561,"Shipping was delayed by two weeks, unacceptable.",email,1,2025-10-20 23:49:58.576514
+337,CUST4983,fast delivery and good packaging.,social_media,2,2025-10-02 23:49:58.576565
+338,CUST6784,"excellent customer service, very responsive and helpful.",social_media,2,2025-10-22 23:49:58.576625
+339,CUST3461,"The product is okay, nothing special.",chat,4,2025-10-10 23:49:58.576683
+340,CUST6341,Fast delivery and good packaging.,social_media,1,2025-10-07 23:49:58.576734
+341,CUST8165,"Terrible customer service, no response to my complaints!",email,4,2025-10-09 23:49:58.576786
+342,CUST9853,"Neutral experience, no major issues.",chat,4,2025-10-19 23:49:58.576845
+343,CUST5558,"Shipping was delayed by two weeks, unacceptable.",chat,4,2025-10-10 23:49:58.576894
+344,CUST4754,"The product is okay, nothing special.",chat,3,2025-10-25 23:49:58.576953
+345,CUST3460,"received the order on time, product as expected.",email,3,2025-10-23 23:49:58.577015
+346,CUST9553,"Average service, could be better!",social_media,1,2025-10-04 23:49:58.577072
+347,CUST6343,"not worth the money, very disappointed!",email,4,2025-10-20 23:49:58.577122
+348,CUST3159,"excellent customer service, very responsive and helpful.",social_media,1,2025-10-17 23:49:58.577171
+349,CUST2037,"Shipping was delayed by two weeks, unacceptable!",chat,2,2025-10-05 23:49:58.577220
+350,CUST8902,"excellent customer service, very responsive and helpful.",email,1,2025-10-07 23:49:58.577269
+351,CUST6251,"Poor quality product, stopped working after a week.",social_media,5,2025-10-10 23:49:58.577317
+352,CUST3023,product doesn't match the description at all.,chat,3,2025-10-23 23:49:58.577366
+353,CUST3563,Fast delivery and good packaging.,chat,4,2025-10-01 23:49:58.577419
+354,CUST4959,"neutral experience, no major issues.",social_media,5,2025-10-06 23:49:58.577470
+355,CUST4390,"Excellent customer service, very responsive and helpful.",chat,2,2025-10-16 23:49:58.577519
+356,CUST1867,"the quality exceeded my expectations, will buy again!",chat,5,2025-10-11 23:49:58.577568
+357,CUST2651,"Received the order on time, product as expected.",chat,1,2025-10-13 23:49:58.577617
+358,CUST2283,"The product is okay, nothing special!",social_media,3,2025-10-10 23:49:58.577665
+359,CUST4471,standard quality product for the price.,social_media,4,2025-10-25 23:49:58.577714
+360,CUST7397,"Shipping was delayed by two weeks, unacceptable.",email,2,2025-10-08 23:49:58.577762
+361,CUST2449,"received the order on time, product as expected!",chat,1,2025-10-27 23:49:58.577815
+362,CUST3096,"Neutral experience, no major issues.",chat,3,2025-10-09 23:49:58.577863
+363,CUST8462,Product doesn't match the description at all.,email,4,2025-10-12 23:49:58.577914
+364,CUST1685,"The quality exceeded my expectations, will buy again.",email,1,2025-10-02 23:49:58.577962
+365,CUST2431,"average service, could be better.",email,4,2025-10-18 23:49:58.578011
+366,CUST9461,Product doesn't match the description at all.,chat,4,2025-10-06 23:49:58.578059
+367,CUST6347,Product doesn't match the description at all!,chat,2,2025-10-06 23:49:58.578111
+368,CUST1689,"The product is okay, nothing special.",chat,2,2025-10-29 23:49:58.578160
+369,CUST6591,"the product is okay, nothing special!",social_media,2,2025-10-15 23:49:58.578208
+370,CUST7285,"terrible customer service, no response to my complaints!",email,2,2025-10-05 23:49:58.578257
+371,CUST2753,fast delivery and good packaging.,chat,5,2025-10-25 23:49:58.578306
+372,CUST7588,"not worth the money, very disappointed.",email,3,2025-10-21 23:49:58.578354
+373,CUST1597,Great product! I love using it every day.,chat,5,2025-10-07 23:49:58.578403
+374,CUST3090,Great product! I love using it every day.,email,5,2025-10-21 23:49:58.578467
+375,CUST4648,"Terrible customer service, no response to my complaints.",chat,1,2025-10-20 23:49:58.578526
+376,CUST7985,Fast delivery and good packaging.,email,2,2025-10-28 23:49:58.578574
+377,CUST5666,"the quality exceeded my expectations, will buy again.",email,4,2025-10-20 23:49:58.578626
+378,CUST6774,"The quality exceeded my expectations, will buy again.",social_media,1,2025-10-06 23:49:58.578676
+379,CUST7823,"Not worth the money, very disappointed!",email,4,2025-10-04 23:49:58.578730
+380,CUST4970,"Average service, could be better.",chat,1,2025-10-22 23:49:58.578778
+381,CUST7744,"Average service, could be better.",email,2,2025-10-03 23:49:58.578832
+382,CUST7411,"Excellent customer service, very responsive and helpful.",social_media,3,2025-10-20 23:49:58.578881
+383,CUST6000,"Not worth the money, very disappointed.",email,4,2025-10-15 23:49:58.578929
+384,CUST3822,standard quality product for the price.,chat,2,2025-10-14 23:49:58.578991
+385,CUST7629,"The quality exceeded my expectations, will buy again!",email,3,2025-10-29 23:49:58.579043
+386,CUST9804,"average service, could be better!",email,5,2025-10-26 23:49:58.579092
+387,CUST8183,"neutral experience, no major issues!",chat,3,2025-10-29 23:49:58.579141
+388,CUST2283,standard quality product for the price.,email,5,2025-10-02 23:49:58.579190
+389,CUST7274,"Poor quality product, stopped working after a week.",chat,3,2025-10-29 23:49:58.579244
+390,CUST7788,Amazing features and user-friendly interface!,email,4,2025-10-27 23:49:58.579296
+391,CUST8544,"received the order on time, product as expected!",email,1,2025-10-19 23:49:58.579354
+392,CUST1587,"Excellent customer service, very responsive and helpful.",social_media,4,2025-10-02 23:49:58.579408
+393,CUST2715,"Neutral experience, no major issues.",chat,5,2025-10-28 23:49:58.579459
+394,CUST7416,"shipping was delayed by two weeks, unacceptable!",social_media,2,2025-10-25 23:49:58.579512
+395,CUST7049,"Average service, could be better.",social_media,3,2025-10-28 23:49:58.579569
+396,CUST4830,"the quality exceeded my expectations, will buy again.",social_media,1,2025-10-07 23:49:58.579622
+397,CUST8358,Standard quality product for the price!,social_media,4,2025-10-09 23:49:58.579675
+398,CUST7115,"the quality exceeded my expectations, will buy again.",email,5,2025-10-18 23:49:58.579727
+399,CUST2138,great product! i love using it every day!,social_media,1,2025-10-29 23:49:58.579783
+400,CUST7701,"Poor quality product, stopped working after a week.",social_media,3,2025-10-24 23:49:58.579850
+401,CUST6626,"neutral experience, no major issues.",email,3,2025-10-10 23:49:58.579905
+402,CUST5088,Great product! I love using it every day!,email,2,2025-10-11 23:49:58.579960
+403,CUST6075,"neutral experience, no major issues!",social_media,3,2025-10-17 23:49:58.580015
+404,CUST2531,"terrible customer service, no response to my complaints.",chat,1,2025-10-11 23:49:58.580074
+405,CUST1285,Standard quality product for the price.,chat,5,2025-10-21 23:49:58.580130
+406,CUST1040,Great product! I love using it every day.,email,3,2025-10-26 23:49:58.580189
+407,CUST4198,"The product is okay, nothing special.",chat,1,2025-10-07 23:49:58.580243
+408,CUST1778,"Received the order on time, product as expected.",chat,1,2025-10-16 23:49:58.580296
+409,CUST8851,"excellent customer service, very responsive and helpful.",email,5,2025-10-29 23:49:58.580346
+410,CUST5577,fast delivery and good packaging!,email,1,2025-10-06 23:49:58.580396
+411,CUST1526,Great product! I love using it every day!,email,4,2025-10-21 23:49:58.580447
+412,CUST8986,"the quality exceeded my expectations, will buy again.",chat,4,2025-10-24 23:49:58.580497
+413,CUST1771,amazing features and user-friendly interface.,email,5,2025-10-08 23:49:58.580555
+414,CUST2185,"average service, could be better.",email,3,2025-10-03 23:49:58.580608
+415,CUST3261,"Terrible customer service, no response to my complaints.",email,1,2025-10-05 23:49:58.580663
+416,CUST8815,"Excellent customer service, very responsive and helpful.",email,5,2025-10-11 23:49:58.580711
+417,CUST9333,"Average service, could be better.",chat,1,2025-10-27 23:49:58.580760
+418,CUST5976,"received the order on time, product as expected.",email,5,2025-10-22 23:49:58.580811
+419,CUST1703,"The product is okay, nothing special.",email,2,2025-10-20 23:49:58.580863
+420,CUST5648,"The product is okay, nothing special.",chat,1,2025-10-13 23:49:58.580926
+421,CUST6670,"not worth the money, very disappointed!",email,3,2025-10-17 23:49:58.580997
+422,CUST4628,"the product is okay, nothing special.",chat,3,2025-10-29 23:49:58.581049
+423,CUST7588,"not worth the money, very disappointed!",social_media,4,2025-10-14 23:49:58.581109
+424,CUST5615,great product! i love using it every day!,email,2,2025-10-05 23:49:58.581161
+425,CUST2875,"The product is okay, nothing special!",chat,5,2025-10-12 23:49:58.581211
+426,CUST1593,"Excellent customer service, very responsive and helpful.",chat,4,2025-10-25 23:49:58.581261
+427,CUST1331,"the quality exceeded my expectations, will buy again.",social_media,4,2025-10-04 23:49:58.581311
+428,CUST5200,"the quality exceeded my expectations, will buy again!",social_media,1,2025-10-20 23:49:58.581366
+429,CUST5658,"excellent customer service, very responsive and helpful.",social_media,3,2025-10-08 23:49:58.581418
+430,CUST2628,"shipping was delayed by two weeks, unacceptable.",email,4,2025-10-24 23:49:58.581467
+431,CUST3466,"The quality exceeded my expectations, will buy again.",chat,2,2025-10-19 23:49:58.581517
+432,CUST5669,great product! i love using it every day.,social_media,5,2025-10-13 23:49:58.581571
+433,CUST2819,standard quality product for the price!,social_media,1,2025-10-09 23:49:58.581635
+434,CUST3120,"Poor quality product, stopped working after a week.",social_media,2,2025-10-09 23:49:58.581687
+435,CUST3242,"Poor quality product, stopped working after a week.",chat,4,2025-10-02 23:49:58.581739
+436,CUST2141,"Average service, could be better.",social_media,1,2025-10-26 23:49:58.581790
+437,CUST4267,"Average service, could be better.",email,2,2025-10-25 23:49:58.581839
+438,CUST4273,"Not worth the money, very disappointed!",email,1,2025-10-02 23:49:58.581914
+439,CUST2829,"excellent customer service, very responsive and helpful.",social_media,3,2025-10-25 23:49:58.581977
+440,CUST2054,"not worth the money, very disappointed.",chat,4,2025-10-26 23:49:58.582026
+441,CUST1442,Great product! I love using it every day.,email,2,2025-10-27 23:49:58.582076
+442,CUST5458,"The product is okay, nothing special.",email,4,2025-10-03 23:49:58.582126
+443,CUST5340,Product doesn't match the description at all.,social_media,2,2025-10-20 23:49:58.582177
+444,CUST7789,Fast delivery and good packaging.,chat,5,2025-10-26 23:49:58.582231
+445,CUST6619,"excellent customer service, very responsive and helpful.",email,1,2025-10-13 23:49:58.582283
+446,CUST2932,"Received the order on time, product as expected!",chat,4,2025-10-28 23:49:58.582337
+447,CUST2439,"Received the order on time, product as expected!",chat,5,2025-10-17 23:49:58.582386
+448,CUST9491,"the quality exceeded my expectations, will buy again.",chat,1,2025-10-19 23:49:58.582434
+449,CUST7626,"Terrible customer service, no response to my complaints.",social_media,1,2025-10-17 23:49:58.582483
+450,CUST4170,standard quality product for the price.,chat,3,2025-10-02 23:49:58.582536
+451,CUST3567,"Excellent customer service, very responsive and helpful!",chat,1,2025-10-02 23:49:58.582591
+452,CUST7207,Fast delivery and good packaging.,email,5,2025-10-03 23:49:58.582656
+453,CUST7538,Fast delivery and good packaging.,chat,3,2025-10-23 23:49:58.582708
+454,CUST1882,"Average service, could be better.",email,1,2025-10-11 23:49:58.582766
+455,CUST9125,product doesn't match the description at all.,chat,2,2025-10-06 23:49:58.582818
+456,CUST4825,"Terrible customer service, no response to my complaints.",social_media,3,2025-10-13 23:49:58.582874
+457,CUST7142,"the quality exceeded my expectations, will buy again.",email,3,2025-10-15 23:49:58.582927
+458,CUST2863,amazing features and user-friendly interface.,social_media,5,2025-10-10 23:49:58.583002
+459,CUST8742,"received the order on time, product as expected!",email,1,2025-10-24 23:49:58.583060
+460,CUST9182,"the quality exceeded my expectations, will buy again.",social_media,5,2025-10-14 23:49:58.583111
+461,CUST3953,"excellent customer service, very responsive and helpful.",chat,5,2025-10-20 23:49:58.583161
+462,CUST1695,"Neutral experience, no major issues!",email,4,2025-10-05 23:49:58.583210
+463,CUST5208,"neutral experience, no major issues!",social_media,3,2025-10-22 23:49:58.583265
+464,CUST7144,"terrible customer service, no response to my complaints!",chat,3,2025-10-15 23:49:58.583317
+465,CUST9448,fast delivery and good packaging!,email,5,2025-10-26 23:49:58.583366
+466,CUST8427,"The quality exceeded my expectations, will buy again!",chat,1,2025-10-24 23:49:58.583417
+467,CUST6409,"the product is okay, nothing special.",social_media,3,2025-10-17 23:49:58.583467
+468,CUST6776,"received the order on time, product as expected!",social_media,3,2025-10-07 23:49:58.583516
+469,CUST2497,"Excellent customer service, very responsive and helpful!",chat,4,2025-10-17 23:49:58.583568
+470,CUST2238,"Not worth the money, very disappointed!",social_media,4,2025-10-16 23:49:58.583618
+471,CUST3368,"not worth the money, very disappointed.",chat,3,2025-10-13 23:49:58.583669
+472,CUST8480,"Shipping was delayed by two weeks, unacceptable.",chat,5,2025-10-05 23:49:58.583718
+473,CUST8241,"poor quality product, stopped working after a week!",social_media,1,2025-10-20 23:49:58.583767
+474,CUST7555,amazing features and user-friendly interface.,chat,4,2025-10-16 23:49:58.583815
+475,CUST6585,amazing features and user-friendly interface.,email,4,2025-10-18 23:49:58.583865
+476,CUST8016,"terrible customer service, no response to my complaints.",social_media,2,2025-10-18 23:49:58.583914
+477,CUST2809,great product! i love using it every day.,social_media,1,2025-10-08 23:49:58.583965
+478,CUST6951,"Poor quality product, stopped working after a week.",email,2,2025-10-01 23:49:58.584016
+479,CUST6793,"Average service, could be better.",social_media,1,2025-10-18 23:49:58.584064
+480,CUST7091,amazing features and user-friendly interface.,chat,3,2025-10-11 23:49:58.584113
+481,CUST8094,fast delivery and good packaging.,email,2,2025-10-20 23:49:58.584161
+482,CUST4607,standard quality product for the price!,social_media,5,2025-10-18 23:49:58.584210
+483,CUST8122,"The product is okay, nothing special!",email,4,2025-10-11 23:49:58.584259
+484,CUST3587,"Average service, could be better.",email,2,2025-10-21 23:49:58.584307
+485,CUST5968,"the quality exceeded my expectations, will buy again.",social_media,2,2025-10-02 23:49:58.584355
+486,CUST5424,"terrible customer service, no response to my complaints.",email,5,2025-10-24 23:49:58.584403
+487,CUST2772,"the product is okay, nothing special!",chat,1,2025-10-28 23:49:58.584452
+488,CUST4220,"Shipping was delayed by two weeks, unacceptable!",social_media,4,2025-10-02 23:49:58.584501
+489,CUST2548,"Not worth the money, very disappointed!",chat,1,2025-10-05 23:49:58.584551
+490,CUST4748,Great product! I love using it every day.,chat,2,2025-10-24 23:49:58.584600
+491,CUST9088,"Not worth the money, very disappointed.",chat,1,2025-10-27 23:49:58.584648
+492,CUST9931,Standard quality product for the price!,chat,1,2025-10-04 23:49:58.584697
+493,CUST3745,"average service, could be better.",chat,1,2025-10-18 23:49:58.584746
+494,CUST3792,"The product is okay, nothing special.",chat,5,2025-10-28 23:49:58.584797
+495,CUST3566,fast delivery and good packaging.,chat,5,2025-10-10 23:49:58.584846
+496,CUST5579,"Shipping was delayed by two weeks, unacceptable.",chat,4,2025-10-17 23:49:58.584896
+497,CUST9835,"terrible customer service, no response to my complaints.",social_media,3,2025-10-22 23:49:58.584944
+498,CUST4276,"the quality exceeded my expectations, will buy again!",email,1,2025-10-15 23:49:58.585009
+499,CUST9584,"average service, could be better.",social_media,4,2025-10-07 23:49:58.585059
+500,CUST1232,Fast delivery and good packaging!,chat,3,2025-10-13 23:49:58.585108
+501,CUST8468,"the product is okay, nothing special.",chat,4,2025-10-11 23:49:58.585159
+502,CUST8006,"the product is okay, nothing special.",email,5,2025-10-02 23:49:58.585208
+503,CUST1215,"the product is okay, nothing special.",social_media,1,2025-10-08 23:49:58.585257
+504,CUST8763,"average service, could be better.",email,1,2025-10-10 23:49:58.585306
+505,CUST3783,"shipping was delayed by two weeks, unacceptable!",social_media,1,2025-10-01 23:49:58.585355
+506,CUST7589,product doesn't match the description at all.,email,5,2025-10-12 23:49:58.585405
+507,CUST6637,"neutral experience, no major issues.",chat,5,2025-10-01 23:49:58.585453
+508,CUST7474,"Not worth the money, very disappointed.",email,3,2025-10-17 23:49:58.585501
+509,CUST3743,"Excellent customer service, very responsive and helpful.",social_media,4,2025-10-03 23:49:58.585550
+510,CUST8186,Product doesn't match the description at all.,chat,1,2025-10-07 23:49:58.585598
+511,CUST1882,"Terrible customer service, no response to my complaints!",chat,2,2025-10-01 23:49:58.585646
+512,CUST3895,"The product is okay, nothing special.",email,2,2025-10-28 23:49:58.585695
+513,CUST7976,"excellent customer service, very responsive and helpful!",social_media,5,2025-10-19 23:49:58.585745
+514,CUST7236,"terrible customer service, no response to my complaints!",email,3,2025-10-08 23:49:58.585794
+515,CUST4583,"Average service, could be better.",email,5,2025-10-02 23:49:58.585844
+516,CUST5967,product doesn't match the description at all.,social_media,3,2025-10-28 23:49:58.585894
+517,CUST4947,"Terrible customer service, no response to my complaints.",social_media,5,2025-10-17 23:49:58.585946
+518,CUST9858,"Received the order on time, product as expected.",chat,4,2025-10-28 23:49:58.585994
+519,CUST3451,"The quality exceeded my expectations, will buy again!",email,1,2025-10-09 23:49:58.586046
+520,CUST3765,"neutral experience, no major issues!",social_media,3,2025-10-13 23:49:58.586095
+521,CUST2105,"excellent customer service, very responsive and helpful.",email,4,2025-10-26 23:49:58.586144
+522,CUST4699,great product! i love using it every day.,chat,1,2025-10-07 23:49:58.586195
+523,CUST6520,Product doesn't match the description at all!,social_media,3,2025-10-08 23:49:58.586245
+524,CUST3871,"excellent customer service, very responsive and helpful!",email,1,2025-10-11 23:49:58.586297
+525,CUST1699,Fast delivery and good packaging!,social_media,4,2025-10-23 23:49:58.586346
+526,CUST3179,Standard quality product for the price!,social_media,2,2025-10-07 23:49:58.586410
+527,CUST7696,product doesn't match the description at all.,social_media,2,2025-10-14 23:49:58.586460
+528,CUST1270,"The quality exceeded my expectations, will buy again.",social_media,4,2025-10-27 23:49:58.586509
+529,CUST4607,fast delivery and good packaging.,email,3,2025-10-06 23:49:58.586557
+530,CUST8415,product doesn't match the description at all!,social_media,2,2025-10-10 23:49:58.586606
+531,CUST5776,"terrible customer service, no response to my complaints.",email,5,2025-10-05 23:49:58.586655
+532,CUST7534,"Received the order on time, product as expected.",email,4,2025-10-23 23:49:58.586703
+533,CUST9533,"poor quality product, stopped working after a week.",email,5,2025-10-15 23:49:58.586754
+534,CUST7028,amazing features and user-friendly interface.,chat,3,2025-10-07 23:49:58.586803
+535,CUST1205,product doesn't match the description at all!,chat,5,2025-10-05 23:49:58.586851
+536,CUST9501,"neutral experience, no major issues!",social_media,4,2025-10-09 23:49:58.586900
+537,CUST5538,"not worth the money, very disappointed.",email,3,2025-10-28 23:49:58.586951
+538,CUST3832,standard quality product for the price.,chat,1,2025-10-26 23:49:58.587008
+539,CUST3800,amazing features and user-friendly interface.,social_media,1,2025-10-29 23:49:58.587058
+540,CUST8361,standard quality product for the price.,email,3,2025-10-22 23:49:58.587106
+541,CUST1166,Standard quality product for the price!,social_media,3,2025-10-01 23:49:58.587155
+542,CUST3120,"Neutral experience, no major issues.",email,1,2025-10-17 23:49:58.587203
+543,CUST8742,"poor quality product, stopped working after a week!",chat,4,2025-10-13 23:49:58.587252
+544,CUST8106,"Average service, could be better!",social_media,5,2025-10-04 23:49:58.587301
+545,CUST3535,standard quality product for the price.,chat,1,2025-10-16 23:49:58.587350
+546,CUST3972,Product doesn't match the description at all.,email,2,2025-10-11 23:49:58.587401
+547,CUST3240,"Poor quality product, stopped working after a week!",email,1,2025-10-25 23:49:58.587449
+548,CUST9850,"the product is okay, nothing special!",chat,5,2025-10-18 23:49:58.587497
+549,CUST4093,"the product is okay, nothing special!",social_media,2,2025-10-11 23:49:58.587546
+550,CUST5595,"shipping was delayed by two weeks, unacceptable!",email,3,2025-10-14 23:49:58.587595
+551,CUST1139,"Not worth the money, very disappointed.",email,1,2025-10-13 23:49:58.587644
+552,CUST7261,"Poor quality product, stopped working after a week!",email,5,2025-10-06 23:49:58.587696
+553,CUST7340,"the product is okay, nothing special.",email,2,2025-10-03 23:49:58.587746
+554,CUST3438,"excellent customer service, very responsive and helpful!",chat,4,2025-10-15 23:49:58.587795
+555,CUST7547,"terrible customer service, no response to my complaints!",chat,3,2025-10-01 23:49:58.587849
+556,CUST6693,"Not worth the money, very disappointed!",chat,2,2025-10-01 23:49:58.587901
+557,CUST2988,Product doesn't match the description at all!,email,2,2025-10-12 23:49:58.587950
+558,CUST8162,Product doesn't match the description at all.,email,1,2025-10-27 23:49:58.587999
+559,CUST7309,product doesn't match the description at all!,chat,1,2025-10-08 23:49:58.588048
+560,CUST3600,product doesn't match the description at all.,social_media,3,2025-10-08 23:49:58.588097
+561,CUST3849,amazing features and user-friendly interface.,social_media,4,2025-10-08 23:49:58.588146
+562,CUST5195,"the quality exceeded my expectations, will buy again.",chat,3,2025-10-03 23:49:58.588194
+563,CUST7409,"Average service, could be better.",chat,5,2025-10-09 23:49:58.588242
+564,CUST2813,Standard quality product for the price!,social_media,3,2025-10-26 23:49:58.588291
+565,CUST5396,"excellent customer service, very responsive and helpful.",chat,1,2025-10-26 23:49:58.588343
+566,CUST3093,"terrible customer service, no response to my complaints.",email,1,2025-10-20 23:49:58.588395
+567,CUST4490,"poor quality product, stopped working after a week.",chat,1,2025-10-10 23:49:58.588443
+568,CUST4676,"The product is okay, nothing special.",email,1,2025-10-03 23:49:58.588492
+569,CUST5138,"Shipping was delayed by two weeks, unacceptable!",social_media,2,2025-10-05 23:49:58.588541
+570,CUST9560,"Shipping was delayed by two weeks, unacceptable!",chat,2,2025-10-09 23:49:58.588590
+571,CUST7136,"Terrible customer service, no response to my complaints.",social_media,4,2025-10-16 23:49:58.588638
+572,CUST4901,Fast delivery and good packaging.,social_media,2,2025-10-04 23:49:58.588686
+573,CUST2361,Great product! I love using it every day.,social_media,2,2025-10-24 23:49:58.588734
+574,CUST2993,standard quality product for the price!,social_media,4,2025-10-24 23:49:58.588783
+575,CUST1489,Great product! I love using it every day.,social_media,3,2025-10-13 23:49:58.588836
+576,CUST3912,"Shipping was delayed by two weeks, unacceptable.",email,3,2025-10-08 23:49:58.588888
+577,CUST9636,Fast delivery and good packaging!,email,2,2025-10-04 23:49:58.588937
+578,CUST6738,"The product is okay, nothing special!",social_media,4,2025-10-25 23:49:58.588998
+579,CUST8352,standard quality product for the price.,chat,2,2025-10-17 23:49:58.589048
+580,CUST4278,Amazing features and user-friendly interface.,chat,5,2025-10-29 23:49:58.589096
+581,CUST6103,"terrible customer service, no response to my complaints.",social_media,2,2025-10-01 23:49:58.589145
+582,CUST3668,fast delivery and good packaging!,email,2,2025-10-15 23:49:58.589194
+583,CUST3187,Amazing features and user-friendly interface!,social_media,3,2025-10-02 23:49:58.589243
+584,CUST4927,"The product is okay, nothing special.",chat,1,2025-10-05 23:49:58.589291
+585,CUST3854,"Received the order on time, product as expected.",social_media,5,2025-10-14 23:49:58.589343
+586,CUST3594,Great product! I love using it every day!,email,5,2025-10-23 23:49:58.589395
+587,CUST9143,"poor quality product, stopped working after a week.",email,5,2025-10-27 23:49:58.589444
+588,CUST3700,"neutral experience, no major issues.",email,1,2025-10-16 23:49:58.589493
+589,CUST5545,Amazing features and user-friendly interface.,social_media,5,2025-10-25 23:49:58.589541
+590,CUST8081,"Poor quality product, stopped working after a week.",chat,1,2025-10-11 23:49:58.589589
+591,CUST8178,"neutral experience, no major issues.",chat,2,2025-10-16 23:49:58.589638
+592,CUST6783,"terrible customer service, no response to my complaints.",social_media,3,2025-10-22 23:49:58.589686
+593,CUST1018,"The product is okay, nothing special.",email,1,2025-10-27 23:49:58.589734
+594,CUST6618,product doesn't match the description at all.,social_media,2,2025-10-17 23:49:58.589785
+595,CUST6552,"poor quality product, stopped working after a week.",email,2,2025-10-09 23:49:58.589838
+596,CUST6126,"Received the order on time, product as expected.",email,2,2025-10-04 23:49:58.589895
+597,CUST7314,great product! i love using it every day!,social_media,5,2025-10-05 23:49:58.589944
+598,CUST4893,"the product is okay, nothing special.",email,3,2025-10-02 23:49:58.589993
+599,CUST7773,"shipping was delayed by two weeks, unacceptable!",email,5,2025-10-21 23:49:58.590042
+600,CUST5994,"terrible customer service, no response to my complaints.",chat,5,2025-10-19 23:49:58.590092
+601,CUST3607,fast delivery and good packaging!,chat,1,2025-10-28 23:49:58.590142
+602,CUST4406,"not worth the money, very disappointed.",chat,4,2025-10-02 23:49:58.590191
+603,CUST3604,Amazing features and user-friendly interface.,email,1,2025-10-08 23:49:58.590240
+604,CUST1002,Standard quality product for the price.,email,3,2025-10-08 23:49:58.590288
+605,CUST7239,"neutral experience, no major issues.",social_media,4,2025-10-03 23:49:58.590338
+606,CUST1670,"Neutral experience, no major issues.",social_media,2,2025-10-02 23:49:58.590388
+607,CUST7457,"Excellent customer service, very responsive and helpful.",email,1,2025-10-25 23:49:58.590436
+608,CUST6330,"Received the order on time, product as expected!",chat,2,2025-10-18 23:49:58.590485
+609,CUST3972,"received the order on time, product as expected.",social_media,4,2025-10-04 23:49:58.590534
+610,CUST1489,great product! i love using it every day.,social_media,3,2025-10-25 23:49:58.590583
+611,CUST7410,Fast delivery and good packaging.,chat,2,2025-10-08 23:49:58.590632
+612,CUST2629,"Not worth the money, very disappointed.",social_media,1,2025-10-18 23:49:58.590681
+613,CUST1370,Product doesn't match the description at all.,social_media,1,2025-10-04 23:49:58.590728
+614,CUST5334,"terrible customer service, no response to my complaints.",chat,1,2025-10-27 23:49:58.590777
+615,CUST5251,"Poor quality product, stopped working after a week.",social_media,5,2025-10-09 23:49:58.590831
+616,CUST4046,product doesn't match the description at all.,chat,5,2025-10-09 23:49:58.590883
+617,CUST4940,standard quality product for the price.,social_media,4,2025-10-10 23:49:58.590932
+618,CUST3581,"Average service, could be better.",email,4,2025-10-24 23:49:58.590987
+619,CUST2837,"received the order on time, product as expected!",email,3,2025-10-12 23:49:58.591038
+620,CUST5172,"poor quality product, stopped working after a week.",email,3,2025-10-24 23:49:58.591087
+621,CUST6669,"excellent customer service, very responsive and helpful!",chat,3,2025-10-14 23:49:58.591136
+622,CUST2474,"the product is okay, nothing special!",social_media,5,2025-10-17 23:49:58.591185
+623,CUST3964,"the product is okay, nothing special.",social_media,5,2025-10-11 23:49:58.591234
+624,CUST1165,"Poor quality product, stopped working after a week.",social_media,4,2025-10-16 23:49:58.591283
+625,CUST4839,"Not worth the money, very disappointed!",chat,1,2025-10-19 23:49:58.591332
+626,CUST1067,product doesn't match the description at all.,social_media,3,2025-10-01 23:49:58.591381
+627,CUST8082,"received the order on time, product as expected.",social_media,3,2025-10-05 23:49:58.591430
+628,CUST8876,Amazing features and user-friendly interface!,social_media,3,2025-10-03 23:49:58.591484
+629,CUST6232,fast delivery and good packaging!,social_media,5,2025-10-20 23:49:58.591534
+630,CUST3961,amazing features and user-friendly interface.,chat,1,2025-10-03 23:49:58.591586
+631,CUST4716,"terrible customer service, no response to my complaints.",chat,2,2025-10-07 23:49:58.591635
+632,CUST7982,"Shipping was delayed by two weeks, unacceptable.",social_media,1,2025-10-26 23:49:58.591685
+633,CUST5749,great product! i love using it every day.,social_media,4,2025-10-12 23:49:58.591734
+634,CUST5875,amazing features and user-friendly interface.,chat,1,2025-10-22 23:49:58.591786
+635,CUST5108,"poor quality product, stopped working after a week.",chat,3,2025-10-17 23:49:58.591834
+636,CUST9135,"excellent customer service, very responsive and helpful.",email,1,2025-10-18 23:49:58.591883
+637,CUST6021,"Not worth the money, very disappointed.",social_media,4,2025-10-13 23:49:58.591935
+638,CUST2262,amazing features and user-friendly interface.,social_media,3,2025-10-06 23:49:58.591984
+639,CUST2257,"The product is okay, nothing special!",email,1,2025-10-13 23:49:58.592033
+640,CUST4805,standard quality product for the price.,social_media,1,2025-10-16 23:49:58.592082
+641,CUST4135,amazing features and user-friendly interface!,social_media,5,2025-10-20 23:49:58.592131
+642,CUST2094,"neutral experience, no major issues.",email,3,2025-10-18 23:49:58.592180
+643,CUST7628,Product doesn't match the description at all.,chat,3,2025-10-10 23:49:58.592229
+644,CUST2942,"The quality exceeded my expectations, will buy again!",email,1,2025-10-22 23:49:58.592278
+645,CUST5134,"The product is okay, nothing special.",chat,5,2025-10-02 23:49:58.592327
+646,CUST6457,Great product! I love using it every day.,email,5,2025-10-24 23:49:58.592383
+647,CUST4373,standard quality product for the price!,social_media,2,2025-10-25 23:49:58.592583
+648,CUST6462,"Poor quality product, stopped working after a week.",chat,3,2025-10-13 23:49:58.592680
+649,CUST7327,Great product! I love using it every day!,social_media,2,2025-10-28 23:49:58.592748
+650,CUST6067,"shipping was delayed by two weeks, unacceptable.",chat,5,2025-10-22 23:49:58.592821
+651,CUST5774,great product! i love using it every day.,social_media,2,2025-10-17 23:49:58.592900
+652,CUST1844,great product! i love using it every day.,email,4,2025-10-14 23:49:58.592961
+653,CUST1226,"shipping was delayed by two weeks, unacceptable.",social_media,4,2025-10-14 23:49:58.593011
+654,CUST3535,"excellent customer service, very responsive and helpful.",social_media,4,2025-10-17 23:49:58.593061
+655,CUST2881,"received the order on time, product as expected.",email,1,2025-10-16 23:49:58.593118
+656,CUST2695,standard quality product for the price!,chat,4,2025-10-03 23:49:58.593169
+657,CUST2666,"poor quality product, stopped working after a week.",social_media,4,2025-10-17 23:49:58.593219
+658,CUST5482,"poor quality product, stopped working after a week.",chat,5,2025-10-03 23:49:58.593268
+659,CUST8869,"average service, could be better!",email,3,2025-10-10 23:49:58.593318
+660,CUST4558,"shipping was delayed by two weeks, unacceptable.",social_media,1,2025-10-08 23:49:58.593372
+661,CUST9467,amazing features and user-friendly interface!,email,5,2025-10-10 23:49:58.593422
+662,CUST4129,"Received the order on time, product as expected.",email,4,2025-10-22 23:49:58.593471
+663,CUST1314,"excellent customer service, very responsive and helpful!",social_media,5,2025-10-04 23:49:58.593520
+664,CUST6592,Standard quality product for the price.,social_media,5,2025-10-01 23:49:58.593569
+665,CUST7751,"terrible customer service, no response to my complaints.",chat,2,2025-10-12 23:49:58.593619
+666,CUST2647,"Received the order on time, product as expected.",chat,2,2025-10-07 23:49:58.593667
+667,CUST4435,Great product! I love using it every day.,social_media,4,2025-10-09 23:49:58.593716
+668,CUST4072,"terrible customer service, no response to my complaints!",chat,1,2025-10-18 23:49:58.593765
+669,CUST2504,"The quality exceeded my expectations, will buy again.",social_media,2,2025-10-17 23:49:58.593813
+670,CUST4303,"neutral experience, no major issues.",email,1,2025-10-20 23:49:58.593862
+671,CUST2504,"neutral experience, no major issues.",social_media,3,2025-10-04 23:49:58.593910
+672,CUST9100,"received the order on time, product as expected!",email,5,2025-10-17 23:49:58.593959
+673,CUST7999,"The quality exceeded my expectations, will buy again.",chat,1,2025-10-13 23:49:58.594010
+674,CUST5763,fast delivery and good packaging.,social_media,2,2025-10-03 23:49:58.594062
+675,CUST8538,Great product! I love using it every day.,chat,3,2025-10-10 23:49:58.594114
+676,CUST1307,Amazing features and user-friendly interface!,chat,2,2025-10-04 23:49:58.594163
+677,CUST6305,great product! i love using it every day.,email,4,2025-10-02 23:49:58.594211
+678,CUST3863,"The quality exceeded my expectations, will buy again!",chat,3,2025-10-22 23:49:58.594259
+679,CUST5005,Great product! I love using it every day.,social_media,4,2025-10-18 23:49:58.594307
+680,CUST9728,"The product is okay, nothing special.",email,4,2025-10-28 23:49:58.594357
+681,CUST9002,"the quality exceeded my expectations, will buy again!",chat,2,2025-10-06 23:49:58.594406
+682,CUST2186,fast delivery and good packaging!,social_media,2,2025-10-18 23:49:58.594455
+683,CUST3398,"Shipping was delayed by two weeks, unacceptable.",email,4,2025-10-12 23:49:58.594503
+684,CUST1128,amazing features and user-friendly interface.,social_media,4,2025-10-08 23:49:58.594551
+685,CUST6552,"Shipping was delayed by two weeks, unacceptable.",chat,3,2025-10-10 23:49:58.594600
+686,CUST9185,"Poor quality product, stopped working after a week.",email,5,2025-10-04 23:49:58.594652
+687,CUST3672,"Neutral experience, no major issues.",social_media,1,2025-10-19 23:49:58.594701
+688,CUST3773,"Average service, could be better.",social_media,4,2025-10-22 23:49:58.594749
+689,CUST4783,"terrible customer service, no response to my complaints.",social_media,2,2025-10-07 23:49:58.594798
+690,CUST5538,"The product is okay, nothing special.",email,5,2025-10-17 23:49:58.594846
+691,CUST8616,"poor quality product, stopped working after a week.",email,5,2025-10-22 23:49:58.594902
+692,CUST2625,"Average service, could be better.",social_media,3,2025-10-17 23:49:58.594955
+693,CUST3504,"The product is okay, nothing special.",social_media,5,2025-10-23 23:49:58.595007
+694,CUST7686,Standard quality product for the price.,chat,5,2025-10-10 23:49:58.595055
+695,CUST7837,"Shipping was delayed by two weeks, unacceptable.",email,5,2025-10-20 23:49:58.595104
+696,CUST7845,fast delivery and good packaging.,social_media,1,2025-10-15 23:49:58.595152
+697,CUST5591,great product! i love using it every day.,email,2,2025-10-16 23:49:58.595201
+698,CUST4580,"Received the order on time, product as expected.",chat,3,2025-10-03 23:49:58.595248
+699,CUST8984,"Received the order on time, product as expected.",email,5,2025-10-07 23:49:58.595297
+700,CUST5485,"Shipping was delayed by two weeks, unacceptable!",chat,2,2025-10-24 23:49:58.595345
+701,CUST8566,"the product is okay, nothing special.",chat,2,2025-10-11 23:49:58.595397
+702,CUST2939,standard quality product for the price.,social_media,4,2025-10-26 23:49:58.595445
+703,CUST2073,"the quality exceeded my expectations, will buy again!",chat,4,2025-10-29 23:49:58.595493
+704,CUST4907,"The quality exceeded my expectations, will buy again.",email,2,2025-10-22 23:49:58.595545
+705,CUST3284,"The product is okay, nothing special.",chat,4,2025-10-28 23:49:58.595594
+706,CUST1961,Standard quality product for the price.,social_media,3,2025-10-22 23:49:58.595646
+707,CUST3845,"Terrible customer service, no response to my complaints.",social_media,2,2025-10-20 23:49:58.595694
+708,CUST7715,"Poor quality product, stopped working after a week.",chat,2,2025-10-28 23:49:58.595742
+709,CUST2657,"The product is okay, nothing special.",chat,5,2025-10-01 23:49:58.595790
+710,CUST1607,"Neutral experience, no major issues!",email,2,2025-10-21 23:49:58.595838
+711,CUST4177,fast delivery and good packaging.,chat,4,2025-10-19 23:49:58.595887
+712,CUST1725,"The product is okay, nothing special.",email,4,2025-10-06 23:49:58.595942
+713,CUST9970,"poor quality product, stopped working after a week.",social_media,1,2025-10-17 23:49:58.595992
+714,CUST1224,"The product is okay, nothing special!",chat,3,2025-10-12 23:49:58.596042
+715,CUST1124,Great product! I love using it every day.,social_media,1,2025-10-15 23:49:58.596090
+716,CUST3971,Fast delivery and good packaging.,social_media,4,2025-10-28 23:49:58.596139
+717,CUST7782,"received the order on time, product as expected!",social_media,1,2025-10-21 23:49:58.596187
+718,CUST6578,"Shipping was delayed by two weeks, unacceptable.",chat,3,2025-10-19 23:49:58.596236
+719,CUST3941,Fast delivery and good packaging.,email,5,2025-10-28 23:49:58.596284
+720,CUST9975,"Average service, could be better!",email,2,2025-10-13 23:49:58.596332
+721,CUST5586,"the quality exceeded my expectations, will buy again.",chat,3,2025-10-15 23:49:58.596382
+722,CUST6877,standard quality product for the price.,chat,4,2025-10-28 23:49:58.596430
+723,CUST2902,Product doesn't match the description at all!,social_media,3,2025-10-07 23:49:58.596482
+724,CUST1016,"neutral experience, no major issues.",social_media,4,2025-10-01 23:49:58.596534
+725,CUST7543,Great product! I love using it every day.,email,5,2025-10-16 23:49:58.596583
+726,CUST7940,product doesn't match the description at all!,social_media,5,2025-10-27 23:49:58.596632
+727,CUST5159,standard quality product for the price.,social_media,4,2025-10-25 23:49:58.596680
+728,CUST5926,"the product is okay, nothing special.",social_media,4,2025-10-26 23:49:58.596728
+729,CUST1044,"Excellent customer service, very responsive and helpful.",chat,2,2025-10-11 23:49:58.596777
+730,CUST3581,"terrible customer service, no response to my complaints.",chat,5,2025-10-10 23:49:58.596827
+731,CUST7382,Amazing features and user-friendly interface.,social_media,4,2025-10-15 23:49:58.596876
+732,CUST7781,"Shipping was delayed by two weeks, unacceptable.",email,4,2025-10-19 23:49:58.596943
+733,CUST6929,fast delivery and good packaging.,chat,2,2025-10-21 23:49:58.596996
+734,CUST6308,product doesn't match the description at all!,social_media,4,2025-10-11 23:49:58.597046
+735,CUST7337,Standard quality product for the price.,email,2,2025-10-02 23:49:58.597094
+736,CUST6002,"Not worth the money, very disappointed.",email,5,2025-10-07 23:49:58.597142
+737,CUST8392,Fast delivery and good packaging.,social_media,2,2025-10-19 23:49:58.597196
+738,CUST7553,"average service, could be better!",email,4,2025-10-19 23:49:58.597247
+739,CUST1194,"Not worth the money, very disappointed!",chat,3,2025-10-20 23:49:58.597296
+740,CUST3077,"The product is okay, nothing special!",email,2,2025-10-10 23:49:58.597349
+741,CUST6856,"poor quality product, stopped working after a week.",email,5,2025-10-17 23:49:58.597398
+742,CUST2260,"not worth the money, very disappointed.",email,2,2025-10-08 23:49:58.597446
+743,CUST6593,"shipping was delayed by two weeks, unacceptable.",chat,3,2025-10-05 23:49:58.597498
+744,CUST4809,"excellent customer service, very responsive and helpful.",email,4,2025-10-14 23:49:58.597547
+745,CUST2409,amazing features and user-friendly interface!,social_media,4,2025-10-05 23:49:58.597596
+746,CUST3172,"neutral experience, no major issues!",chat,5,2025-10-23 23:49:58.597645
+747,CUST4981,"not worth the money, very disappointed.",email,2,2025-10-28 23:49:58.597694
+748,CUST5535,product doesn't match the description at all!,chat,4,2025-10-05 23:49:58.597743
+749,CUST1662,great product! i love using it every day.,email,4,2025-10-17 23:49:58.597791
+750,CUST6581,"the product is okay, nothing special.",social_media,5,2025-10-23 23:49:58.597840
+751,CUST3364,standard quality product for the price.,chat,4,2025-10-23 23:49:58.597892
+752,CUST5651,"Neutral experience, no major issues!",social_media,4,2025-10-28 23:49:58.597941
+753,CUST7010,fast delivery and good packaging.,email,3,2025-10-16 23:49:58.597990
+754,CUST5571,Standard quality product for the price.,social_media,1,2025-10-11 23:49:58.598043
+755,CUST1325,"neutral experience, no major issues!",chat,5,2025-10-05 23:49:58.598099
+756,CUST9832,Standard quality product for the price.,chat,2,2025-10-10 23:49:58.598149
+757,CUST5042,"average service, could be better!",social_media,3,2025-10-01 23:49:58.598198
+758,CUST4966,"Poor quality product, stopped working after a week!",chat,3,2025-10-04 23:49:58.598247
+759,CUST8493,fast delivery and good packaging.,social_media,1,2025-10-22 23:49:58.598300
+760,CUST6594,"Received the order on time, product as expected.",social_media,1,2025-10-18 23:49:58.598351
+761,CUST5085,"average service, could be better!",email,4,2025-10-11 23:49:58.598401
+762,CUST4512,"poor quality product, stopped working after a week!",social_media,5,2025-10-08 23:49:58.598455
+763,CUST5039,"Average service, could be better!",social_media,5,2025-10-10 23:49:58.598504
+764,CUST1298,"Not worth the money, very disappointed.",chat,2,2025-10-17 23:49:58.598557
+765,CUST7578,"average service, could be better.",email,4,2025-10-18 23:49:58.598608
+766,CUST3657,standard quality product for the price.,social_media,3,2025-10-19 23:49:58.598659
+767,CUST6696,"the quality exceeded my expectations, will buy again.",chat,4,2025-10-27 23:49:58.598708
+768,CUST5362,"Not worth the money, very disappointed!",social_media,4,2025-10-23 23:49:58.598757
+769,CUST9106,"received the order on time, product as expected!",email,4,2025-10-11 23:49:58.598806
+770,CUST9792,Fast delivery and good packaging.,email,5,2025-10-01 23:49:58.598854
+771,CUST6599,"poor quality product, stopped working after a week!",chat,1,2025-10-13 23:49:58.598919
+772,CUST8382,"terrible customer service, no response to my complaints.",chat,2,2025-10-17 23:49:58.598969
+773,CUST1920,"Terrible customer service, no response to my complaints.",chat,4,2025-10-08 23:49:58.599018
+774,CUST9989,"Received the order on time, product as expected.",social_media,1,2025-10-02 23:49:58.599068
+775,CUST1946,Great product! I love using it every day.,social_media,4,2025-10-24 23:49:58.599117
+776,CUST7360,product doesn't match the description at all.,social_media,5,2025-10-20 23:49:58.599169
+777,CUST2464,"Terrible customer service, no response to my complaints!",chat,1,2025-10-23 23:49:58.599218
+778,CUST2211,"Received the order on time, product as expected.",chat,3,2025-10-28 23:49:58.599266
+779,CUST8680,Amazing features and user-friendly interface.,email,4,2025-10-23 23:49:58.599315
+780,CUST1919,"Neutral experience, no major issues.",chat,1,2025-10-11 23:49:58.599364
+781,CUST6275,amazing features and user-friendly interface.,chat,4,2025-10-02 23:49:58.599412
+782,CUST4622,"received the order on time, product as expected.",social_media,3,2025-10-14 23:49:58.599460
+783,CUST8370,"Neutral experience, no major issues!",chat,1,2025-10-28 23:49:58.599509
+784,CUST2478,"Average service, could be better!",chat,4,2025-10-01 23:49:58.599557
+785,CUST7533,Great product! I love using it every day!,social_media,2,2025-10-24 23:49:58.599606
+786,CUST6476,"average service, could be better.",chat,3,2025-10-05 23:49:58.599655
+787,CUST9346,product doesn't match the description at all!,email,2,2025-10-23 23:49:58.599707
+788,CUST9938,"Shipping was delayed by two weeks, unacceptable.",chat,5,2025-10-09 23:49:58.599756
+789,CUST9465,Standard quality product for the price.,chat,4,2025-10-27 23:49:58.599804
+790,CUST5675,"Terrible customer service, no response to my complaints.",social_media,2,2025-10-03 23:49:58.599855
+791,CUST4243,"excellent customer service, very responsive and helpful!",email,2,2025-10-24 23:49:58.599904
+792,CUST6982,Product doesn't match the description at all.,email,1,2025-10-16 23:49:58.599952
+793,CUST7559,"Terrible customer service, no response to my complaints.",social_media,1,2025-10-25 23:49:58.600003
+794,CUST4854,"terrible customer service, no response to my complaints.",email,2,2025-10-23 23:49:58.600052
+795,CUST9226,"Received the order on time, product as expected.",social_media,3,2025-10-24 23:49:58.600100
+796,CUST7663,"average service, could be better!",social_media,5,2025-10-07 23:49:58.600149
+797,CUST9022,Product doesn't match the description at all.,social_media,4,2025-10-14 23:49:58.600197
+798,CUST2016,"received the order on time, product as expected.",social_media,1,2025-10-23 23:49:58.600246
+799,CUST3313,standard quality product for the price.,social_media,2,2025-10-19 23:49:58.600295
+800,CUST2689,"neutral experience, no major issues!",email,1,2025-10-16 23:49:58.600344
+801,CUST6649,"neutral experience, no major issues.",email,4,2025-10-17 23:49:58.600394
+802,CUST6560,"The product is okay, nothing special.",chat,4,2025-10-02 23:49:58.600445
+803,CUST8235,"The quality exceeded my expectations, will buy again.",social_media,1,2025-10-16 23:49:58.600493
+804,CUST6911,"shipping was delayed by two weeks, unacceptable!",chat,3,2025-10-14 23:49:58.600551
+805,CUST2141,"Terrible customer service, no response to my complaints.",chat,5,2025-10-12 23:49:58.600601
+806,CUST5270,Standard quality product for the price.,chat,2,2025-10-18 23:49:58.600650
+807,CUST6266,standard quality product for the price.,email,2,2025-10-27 23:49:58.600698
+808,CUST5658,"terrible customer service, no response to my complaints!",email,2,2025-10-19 23:49:58.600748
+809,CUST6979,"terrible customer service, no response to my complaints.",chat,3,2025-10-02 23:49:58.600796
+810,CUST4197,"The product is okay, nothing special.",email,3,2025-10-13 23:49:58.600845
+811,CUST3639,Fast delivery and good packaging.,chat,3,2025-10-24 23:49:58.600893
+812,CUST5539,"Received the order on time, product as expected!",chat,4,2025-10-17 23:49:58.600950
+813,CUST4560,"Neutral experience, no major issues.",social_media,5,2025-10-29 23:49:58.600999
+814,CUST6014,"Poor quality product, stopped working after a week.",social_media,3,2025-10-17 23:49:58.601047
+815,CUST2882,"The product is okay, nothing special.",chat,1,2025-10-17 23:49:58.601096
+816,CUST6254,"Average service, could be better!",chat,3,2025-10-12 23:49:58.601144
+817,CUST8966,amazing features and user-friendly interface.,social_media,3,2025-10-09 23:49:58.601192
+818,CUST7772,Product doesn't match the description at all.,email,5,2025-10-02 23:49:58.601240
+819,CUST3181,Great product! I love using it every day.,email,2,2025-10-19 23:49:58.601288
+820,CUST6622,"Shipping was delayed by two weeks, unacceptable.",email,5,2025-10-09 23:49:58.601335
+821,CUST8036,"the quality exceeded my expectations, will buy again.",email,3,2025-10-06 23:49:58.601418
+822,CUST5603,"Received the order on time, product as expected.",social_media,1,2025-10-19 23:49:58.601469
+823,CUST8192,"excellent customer service, very responsive and helpful.",email,2,2025-10-14 23:49:58.601519
+824,CUST2871,"Poor quality product, stopped working after a week.",social_media,1,2025-10-18 23:49:58.601567
+825,CUST8813,"not worth the money, very disappointed.",social_media,2,2025-10-09 23:49:58.601615
+826,CUST2001,Product doesn't match the description at all.,chat,1,2025-10-20 23:49:58.601663
+827,CUST5476,"Neutral experience, no major issues.",email,4,2025-10-21 23:49:58.601712
+828,CUST7297,standard quality product for the price.,social_media,4,2025-10-26 23:49:58.601761
+829,CUST4332,great product! i love using it every day.,social_media,3,2025-10-10 23:49:58.601963
+830,CUST8788,Standard quality product for the price!,chat,2,2025-10-20 23:49:58.602016
+831,CUST8533,"Received the order on time, product as expected!",social_media,1,2025-10-21 23:49:58.602066
+832,CUST5471,"Neutral experience, no major issues.",email,3,2025-10-17 23:49:58.602114
+833,CUST1198,"Average service, could be better!",email,2,2025-10-28 23:49:58.602164
+834,CUST1178,"Poor quality product, stopped working after a week!",social_media,5,2025-10-25 23:49:58.602213
+835,CUST5588,"Terrible customer service, no response to my complaints.",social_media,1,2025-10-28 23:49:58.602267
+836,CUST2605,"Shipping was delayed by two weeks, unacceptable.",email,2,2025-10-27 23:49:58.602321
+837,CUST9516,Product doesn't match the description at all.,social_media,2,2025-10-11 23:49:58.602369
+838,CUST5239,"Poor quality product, stopped working after a week.",social_media,4,2025-10-06 23:49:58.602418
+839,CUST8088,"shipping was delayed by two weeks, unacceptable.",social_media,1,2025-10-11 23:49:58.602467
+840,CUST6109,"poor quality product, stopped working after a week!",social_media,3,2025-10-22 23:49:58.602516
+841,CUST3220,"The quality exceeded my expectations, will buy again.",chat,4,2025-10-17 23:49:58.602567
+842,CUST1913,"Terrible customer service, no response to my complaints!",social_media,2,2025-10-07 23:49:58.602616
+843,CUST8037,"poor quality product, stopped working after a week.",email,1,2025-10-28 23:49:58.602666
+844,CUST8769,"Average service, could be better!",social_media,3,2025-10-14 23:49:58.602714
+845,CUST4797,fast delivery and good packaging!,chat,3,2025-10-03 23:49:58.602763
+846,CUST2335,"terrible customer service, no response to my complaints!",email,5,2025-10-08 23:49:58.602812
+847,CUST3330,Amazing features and user-friendly interface.,social_media,3,2025-10-29 23:49:58.602861
+848,CUST6417,"the product is okay, nothing special.",chat,4,2025-10-09 23:49:58.602919
+849,CUST3256,Great product! I love using it every day.,chat,4,2025-10-27 23:49:58.602970
+850,CUST8437,Fast delivery and good packaging!,social_media,4,2025-10-14 23:49:58.603020
+851,CUST6969,"Received the order on time, product as expected.",email,1,2025-10-12 23:49:58.603069
+852,CUST7414,"poor quality product, stopped working after a week.",chat,2,2025-10-12 23:49:58.603118
+853,CUST9033,amazing features and user-friendly interface.,social_media,3,2025-10-06 23:49:58.603168
+854,CUST5174,"not worth the money, very disappointed.",email,4,2025-10-18 23:49:58.603217
+855,CUST6596,"Neutral experience, no major issues.",email,5,2025-10-07 23:49:58.603265
+856,CUST5435,standard quality product for the price.,email,1,2025-10-09 23:49:58.603314
+857,CUST4199,"received the order on time, product as expected!",email,3,2025-10-13 23:49:58.603365
+858,CUST7054,"the product is okay, nothing special.",email,2,2025-10-28 23:49:58.603414
+859,CUST2551,"Neutral experience, no major issues!",chat,1,2025-10-11 23:49:58.603463
+860,CUST9456,"Shipping was delayed by two weeks, unacceptable.",email,1,2025-10-19 23:49:58.603512
+861,CUST3925,Amazing features and user-friendly interface.,chat,2,2025-10-29 23:49:58.603561
+862,CUST8299,"excellent customer service, very responsive and helpful.",social_media,1,2025-10-26 23:49:58.603611
+863,CUST2128,"received the order on time, product as expected.",chat,3,2025-10-07 23:49:58.603660
+864,CUST3741,Amazing features and user-friendly interface.,chat,2,2025-10-17 23:49:58.603709
+865,CUST7801,great product! i love using it every day.,email,3,2025-10-07 23:49:58.603757
+866,CUST3118,"Poor quality product, stopped working after a week.",social_media,2,2025-10-06 23:49:58.603806
+867,CUST9243,"excellent customer service, very responsive and helpful.",chat,2,2025-10-12 23:49:58.603855
+868,CUST2867,"the product is okay, nothing special.",email,5,2025-10-20 23:49:58.603905
+869,CUST1240,"The quality exceeded my expectations, will buy again!",social_media,4,2025-10-13 23:49:58.603954
+870,CUST8995,"Not worth the money, very disappointed.",social_media,3,2025-10-27 23:49:58.604003
+871,CUST7568,"neutral experience, no major issues!",chat,5,2025-10-20 23:49:58.604052
+872,CUST5493,"Excellent customer service, very responsive and helpful.",email,2,2025-10-07 23:49:58.604101
+873,CUST9107,"Shipping was delayed by two weeks, unacceptable.",social_media,3,2025-10-28 23:49:58.604149
+874,CUST3757,"the quality exceeded my expectations, will buy again.",chat,5,2025-10-25 23:49:58.604197
+875,CUST9683,great product! i love using it every day.,social_media,1,2025-10-03 23:49:58.604246
+876,CUST1585,"received the order on time, product as expected.",chat,2,2025-10-19 23:49:58.604295
+877,CUST4398,Great product! I love using it every day!,email,3,2025-10-18 23:49:58.604343
+878,CUST9518,standard quality product for the price.,chat,5,2025-10-11 23:49:58.604395
+879,CUST2861,"excellent customer service, very responsive and helpful.",chat,2,2025-10-08 23:49:58.604444
+880,CUST1901,"shipping was delayed by two weeks, unacceptable.",email,5,2025-10-17 23:49:58.604493
+881,CUST1026,Great product! I love using it every day.,social_media,2,2025-10-04 23:49:58.604542
+882,CUST4140,Great product! I love using it every day.,social_media,4,2025-10-01 23:49:58.604591
+883,CUST8798,"excellent customer service, very responsive and helpful.",social_media,2,2025-10-14 23:49:58.604639
+884,CUST3460,"neutral experience, no major issues!",email,2,2025-10-28 23:49:58.604688
+885,CUST7430,great product! i love using it every day!,email,1,2025-10-12 23:49:58.604738
+886,CUST3565,"The product is okay, nothing special.",social_media,1,2025-10-23 23:49:58.604790
+887,CUST7269,product doesn't match the description at all.,social_media,2,2025-10-02 23:49:58.604839
+888,CUST5151,great product! i love using it every day!,email,2,2025-10-14 23:49:58.604889
+889,CUST5593,"Shipping was delayed by two weeks, unacceptable!",social_media,3,2025-10-04 23:49:58.604952
+890,CUST4672,"Excellent customer service, very responsive and helpful.",social_media,4,2025-10-07 23:49:58.605002
+891,CUST3223,"Average service, could be better.",chat,2,2025-10-19 23:49:58.605051
+892,CUST5704,Fast delivery and good packaging.,chat,1,2025-10-13 23:49:58.605099
+893,CUST8127,"Not worth the money, very disappointed.",email,1,2025-10-21 23:49:58.605147
+894,CUST4001,amazing features and user-friendly interface.,email,1,2025-10-19 23:49:58.605196
+895,CUST9044,fast delivery and good packaging!,email,2,2025-10-13 23:49:58.605245
+896,CUST3120,"Excellent customer service, very responsive and helpful!",chat,4,2025-10-16 23:49:58.605294
+897,CUST9055,great product! i love using it every day!,email,4,2025-10-15 23:49:58.605342
+898,CUST1996,"The product is okay, nothing special.",email,5,2025-10-07 23:49:58.605393
+899,CUST8853,"the quality exceeded my expectations, will buy again.",chat,4,2025-10-02 23:49:58.605442
+900,CUST1786,great product! i love using it every day.,chat,5,2025-10-13 23:49:58.605490
+901,CUST6994,"Average service, could be better!",email,4,2025-10-13 23:49:58.605538
+902,CUST4701,"terrible customer service, no response to my complaints!",chat,3,2025-10-23 23:49:58.605587
+903,CUST7704,"neutral experience, no major issues!",chat,4,2025-10-05 23:49:58.605636
+904,CUST7031,Product doesn't match the description at all.,chat,2,2025-10-10 23:49:58.605684
+905,CUST8328,"terrible customer service, no response to my complaints.",email,3,2025-10-04 23:49:58.605733
+906,CUST3506,"shipping was delayed by two weeks, unacceptable.",email,4,2025-10-28 23:49:58.605781
+907,CUST4661,"neutral experience, no major issues!",chat,1,2025-10-06 23:49:58.605830
+908,CUST6091,"Neutral experience, no major issues.",chat,4,2025-10-22 23:49:58.605882
+909,CUST7447,"Excellent customer service, very responsive and helpful.",chat,1,2025-10-02 23:49:58.605931
+910,CUST9269,"excellent customer service, very responsive and helpful.",social_media,3,2025-10-14 23:49:58.605980
+911,CUST6311,"The quality exceeded my expectations, will buy again.",chat,4,2025-10-26 23:49:58.606029
+912,CUST4122,"poor quality product, stopped working after a week!",chat,4,2025-10-22 23:49:58.606078
+913,CUST1815,"Terrible customer service, no response to my complaints!",social_media,4,2025-10-23 23:49:58.606128
+914,CUST1534,"the product is okay, nothing special.",email,3,2025-10-09 23:49:58.606177
+915,CUST5500,Fast delivery and good packaging.,email,3,2025-10-22 23:49:58.606225
+916,CUST3940,fast delivery and good packaging!,email,3,2025-10-27 23:49:58.606274
+917,CUST4309,"terrible customer service, no response to my complaints!",chat,2,2025-10-28 23:49:58.606324
+918,CUST1882,"shipping was delayed by two weeks, unacceptable.",chat,2,2025-10-29 23:49:58.606375
+919,CUST6204,"average service, could be better.",social_media,4,2025-10-08 23:49:58.606424
+920,CUST9521,"Shipping was delayed by two weeks, unacceptable.",chat,5,2025-10-28 23:49:58.606473
+921,CUST7795,"Poor quality product, stopped working after a week.",email,3,2025-10-21 23:49:58.606521
+922,CUST6127,"excellent customer service, very responsive and helpful.",chat,3,2025-10-26 23:49:58.606570
+923,CUST8124,"received the order on time, product as expected.",chat,4,2025-10-08 23:49:58.606619
+924,CUST6413,fast delivery and good packaging!,chat,4,2025-10-08 23:49:58.606669
+925,CUST8557,"Received the order on time, product as expected!",chat,4,2025-10-13 23:49:58.606718
+926,CUST6367,"the quality exceeded my expectations, will buy again.",chat,3,2025-10-24 23:49:58.606766
+927,CUST5920,Fast delivery and good packaging.,email,1,2025-10-10 23:49:58.606815
+928,CUST9216,"average service, could be better.",chat,3,2025-10-19 23:49:58.606867
+929,CUST6918,"terrible customer service, no response to my complaints.",chat,1,2025-10-23 23:49:58.606917
+930,CUST3276,"Not worth the money, very disappointed.",email,5,2025-10-28 23:49:58.606974
+931,CUST8933,amazing features and user-friendly interface.,social_media,3,2025-10-06 23:49:58.607023
+932,CUST9368,"Not worth the money, very disappointed.",email,4,2025-10-19 23:49:58.607072
+933,CUST6720,"excellent customer service, very responsive and helpful!",chat,2,2025-10-26 23:49:58.607124
+934,CUST4381,Product doesn't match the description at all.,social_media,2,2025-10-14 23:49:58.607174
+935,CUST1004,Great product! I love using it every day.,chat,5,2025-10-04 23:49:58.607224
+936,CUST3663,"Neutral experience, no major issues.",chat,5,2025-10-03 23:49:58.607272
+937,CUST7737,product doesn't match the description at all!,chat,4,2025-10-17 23:49:58.607322
+938,CUST4159,fast delivery and good packaging.,chat,4,2025-10-18 23:49:58.607373
+939,CUST6636,"Terrible customer service, no response to my complaints!",chat,4,2025-10-19 23:49:58.607423
+940,CUST6481,Product doesn't match the description at all.,email,1,2025-10-06 23:49:58.607472
+941,CUST4823,Standard quality product for the price.,social_media,4,2025-10-26 23:49:58.607521
+942,CUST5516,fast delivery and good packaging.,chat,1,2025-10-07 23:49:58.607569
+943,CUST3508,"received the order on time, product as expected.",email,5,2025-10-07 23:49:58.607618
+944,CUST7964,"the product is okay, nothing special!",chat,5,2025-10-20 23:49:58.607672
+945,CUST8688,"Shipping was delayed by two weeks, unacceptable.",chat,5,2025-10-18 23:49:58.607721
+946,CUST9388,fast delivery and good packaging.,chat,4,2025-10-28 23:49:58.607773
+947,CUST9761,"Neutral experience, no major issues.",chat,5,2025-10-16 23:49:58.607824
+948,CUST2223,"The product is okay, nothing special.",chat,4,2025-10-25 23:49:58.607873
+949,CUST6892,"the quality exceeded my expectations, will buy again!",chat,3,2025-10-01 23:49:58.607922
+950,CUST4985,"the quality exceeded my expectations, will buy again.",chat,3,2025-10-14 23:49:58.607970
+951,CUST1572,"not worth the money, very disappointed.",email,4,2025-10-09 23:49:58.608019
+952,CUST9417,"excellent customer service, very responsive and helpful.",social_media,3,2025-10-21 23:49:58.608067
+953,CUST4407,"Neutral experience, no major issues.",email,1,2025-10-18 23:49:58.608115
+954,CUST8952,Amazing features and user-friendly interface.,email,2,2025-10-14 23:49:58.608164
+955,CUST8257,"the product is okay, nothing special.",social_media,3,2025-10-13 23:49:58.608212
+956,CUST3262,"Neutral experience, no major issues!",chat,4,2025-10-28 23:49:58.608262
+957,CUST5784,great product! i love using it every day.,social_media,3,2025-10-02 23:49:58.608310
+958,CUST5573,Product doesn't match the description at all!,email,5,2025-10-18 23:49:58.608359
+959,CUST6755,"neutral experience, no major issues.",social_media,1,2025-10-13 23:49:58.608454
+960,CUST8865,"average service, could be better.",social_media,5,2025-10-07 23:49:58.608566
+961,CUST1164,"poor quality product, stopped working after a week.",email,4,2025-10-09 23:49:58.608661
+962,CUST9236,standard quality product for the price!,email,2,2025-10-12 23:49:58.608749
+963,CUST1364,"neutral experience, no major issues.",chat,4,2025-10-18 23:49:58.608894
+964,CUST7468,"Terrible customer service, no response to my complaints.",email,4,2025-10-07 23:49:58.608998
+965,CUST7537,product doesn't match the description at all.,chat,1,2025-10-20 23:49:58.609061
+966,CUST7747,"poor quality product, stopped working after a week!",social_media,4,2025-10-13 23:49:58.609114
+967,CUST2168,"Terrible customer service, no response to my complaints!",chat,5,2025-10-25 23:49:58.609171
+968,CUST4555,Product doesn't match the description at all.,email,4,2025-10-12 23:49:58.609223
+969,CUST4875,great product! i love using it every day.,email,1,2025-10-04 23:49:58.609277
+970,CUST9283,"Average service, could be better!",chat,1,2025-10-14 23:49:58.609327
+971,CUST9347,"Not worth the money, very disappointed.",chat,4,2025-10-25 23:49:58.609378
+972,CUST2407,"not worth the money, very disappointed.",email,2,2025-10-29 23:49:58.609427
+973,CUST1551,Great product! I love using it every day!,email,3,2025-10-27 23:49:58.609476
+974,CUST6555,"Shipping was delayed by two weeks, unacceptable.",social_media,5,2025-10-18 23:49:58.609531
+975,CUST6490,"received the order on time, product as expected.",chat,5,2025-10-09 23:49:58.609581
+976,CUST7354,"received the order on time, product as expected.",email,1,2025-10-06 23:49:58.609630
+977,CUST5378,"terrible customer service, no response to my complaints!",chat,2,2025-10-15 23:49:58.609682
+978,CUST6585,"Excellent customer service, very responsive and helpful!",social_media,4,2025-10-09 23:49:58.609732
+979,CUST4459,"Poor quality product, stopped working after a week!",social_media,1,2025-10-24 23:49:58.609781
+980,CUST3243,"Shipping was delayed by two weeks, unacceptable!",email,4,2025-10-11 23:49:58.609830
+981,CUST9971,"not worth the money, very disappointed.",chat,5,2025-10-12 23:49:58.609878
+982,CUST4406,Great product! I love using it every day.,chat,3,2025-10-02 23:49:58.609927
+983,CUST2749,"shipping was delayed by two weeks, unacceptable.",social_media,4,2025-10-03 23:49:58.609975
+984,CUST7784,"The quality exceeded my expectations, will buy again!",email,4,2025-10-20 23:49:58.610024
+985,CUST8194,Standard quality product for the price.,social_media,3,2025-10-02 23:49:58.610072
+986,CUST2502,"excellent customer service, very responsive and helpful.",social_media,1,2025-10-28 23:49:58.610123
+987,CUST7856,"Terrible customer service, no response to my complaints.",chat,4,2025-10-16 23:49:58.610187
+988,CUST7310,"Not worth the money, very disappointed!",social_media,3,2025-10-10 23:49:58.610236
+989,CUST5911,"Shipping was delayed by two weeks, unacceptable.",chat,3,2025-10-10 23:49:58.610285
+990,CUST6816,"Received the order on time, product as expected!",chat,4,2025-10-18 23:49:58.610334
+991,CUST6003,Product doesn't match the description at all.,email,4,2025-10-23 23:49:58.610383
+992,CUST3064,"excellent customer service, very responsive and helpful.",chat,2,2025-10-26 23:49:58.610432
+993,CUST5598,"terrible customer service, no response to my complaints!",chat,1,2025-10-23 23:49:58.610486
+994,CUST9061,"terrible customer service, no response to my complaints.",chat,2,2025-10-28 23:49:58.610534
+995,CUST7658,"Average service, could be better.",social_media,2,2025-10-08 23:49:58.610583
+996,CUST9879,"Poor quality product, stopped working after a week.",chat,3,2025-10-13 23:49:58.610631
+997,CUST6648,"Terrible customer service, no response to my complaints.",email,2,2025-10-10 23:49:58.610680
+998,CUST4557,"Poor quality product, stopped working after a week!",social_media,5,2025-10-26 23:49:58.610731
+999,CUST1687,"Not worth the money, very disappointed!",social_media,3,2025-10-08 23:49:58.610781
+1000,CUST1845,"The quality exceeded my expectations, will buy again.",social_media,4,2025-10-17 23:49:58.610829

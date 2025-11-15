@@ -1,0 +1,57 @@
+=== CUSTOMER FEEDBACK ANALYSIS REPORT ===
+Total Feedbacks Analyzed: 60
+Average Rating: 3.35/5
+Positive Sentiment: 40.0%
+Negative Sentiment: 20.0%
+Neutral Sentiment: 40.0%
+
+=== SOURCE ANALYSIS ===
+EMAIL:
+  positive: 7.1%
+  negative: 28.6%
+  neutral: 64.3%
+CHAT:
+  positive: 45.0%
+  negative: 15.0%
+  neutral: 40.0%
+SOCIAL_MEDIA:
+  positive: 53.8%
+  negative: 19.2%
+  neutral: 26.9%
+
+=== COMMON ISSUES (from negative feedback) ===
+- terrible customer service, no response to my complaints!: 1 occurrences
+- Not worth the money, very disappointed.: 1 occurrences
+- Not worth the money, very disappointed!: 1 occurrences
+- Terrible customer service, no response to my complaints.: 1 occurrences
+- Terrible customer service, no response to my complaints!: 1 occurrences
+
+=== RATING vs SENTIMENT CORRELATION ===
+Rating 1:
+  positive: 20.0%
+  negative: 20.0%
+  neutral: 60.0%
+Rating 2:
+  positive: 28.6%
+  negative: 7.1%
+  neutral: 64.3%
+Rating 3:
+  positive: 44.4%
+  negative: 33.3%
+  neutral: 22.2%
+Rating 4:
+  positive: 42.1%
+  negative: 21.1%
+  neutral: 36.8%
+Rating 5:
+  positive: 53.8%
+  negative: 23.1%
+  neutral: 23.1%
+
+=== PREDICTIONS & RECOMMENDATIONS ===
+WARNING: Moderate negative feedback level. Monitor closely.
+Recommended actions:
+1. Analyze negative feedback patterns
+2. Improve customer service training
+3. Proactive customer outreach
+Predicted customer satisfaction trend for next month: declining
